@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-11-29T23:22:27.889Z",
+  "updatedAt": "2026-11-29T23:22:30.868Z",
   "sections": [
     {
       "id": "groceries",
@@ -389,6 +389,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-11-29T23:22:27.458Z",
       "updatedAt": "2026-11-29T23:22:27.458Z"
+    },
+    {
+      "id": "c25a4f47-176d-48c3-a5dd-5786c427b33b",
+      "text": "Bananas",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-11-29T23:22:30.581Z",
+      "updatedAt": "2026-11-29T23:22:30.581Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
