@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-11-29T23:22:49.135Z",
+  "updatedAt": "2026-11-29T23:23:28.197Z",
   "sections": [
     {
       "id": "groceries",
@@ -412,6 +412,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-11-29T23:22:48.842Z",
       "updatedAt": "2026-11-29T23:22:48.842Z"
+    },
+    {
+      "id": "413b74b0-7114-49f6-94a6-43d47d5cb974",
+      "text": "Meatballs",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-11-29T23:23:27.827Z",
+      "updatedAt": "2026-11-29T23:23:27.827Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
