@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-11-29T23:22:42.083Z",
+  "updatedAt": "2026-11-29T23:22:49.135Z",
   "sections": [
     {
       "id": "groceries",
@@ -404,6 +404,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-11-29T23:22:41.821Z",
       "updatedAt": "2026-11-29T23:22:41.821Z"
+    },
+    {
+      "id": "dccf8bba-7643-49b2-bd73-92283d44cf7d",
+      "text": "Sliced cheese",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-11-29T23:22:48.842Z",
+      "updatedAt": "2026-11-29T23:22:48.842Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
