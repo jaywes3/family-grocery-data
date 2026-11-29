@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-11-29T23:22:38.104Z",
+  "updatedAt": "2026-11-29T23:22:42.083Z",
   "sections": [
     {
       "id": "groceries",
@@ -396,6 +396,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-11-29T23:22:37.769Z",
       "updatedAt": "2026-11-29T23:22:37.769Z"
+    },
+    {
+      "id": "1f42fb30-d768-46d7-8b2e-786a27fa9ef2",
+      "text": "Milk",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-11-29T23:22:41.821Z",
+      "updatedAt": "2026-11-29T23:22:41.821Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
