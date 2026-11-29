@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-11-27T16:10:17.718Z",
+  "updatedAt": "2026-11-29T21:44:23.873Z",
   "sections": [
     {
       "id": "groceries",
@@ -514,6 +514,14 @@
       "sectionId": "target",
       "createdAt": "2026-11-23T15:29:55.097Z",
       "updatedAt": "2026-11-23T15:29:55.097Z"
+    },
+    {
+      "id": "c75b9f5d-be96-4983-9f47-42ba9d42cc23",
+      "text": "Blue juice",
+      "done": false,
+      "sectionId": "target",
+      "createdAt": "2026-11-29T21:44:23.598Z",
+      "updatedAt": "2026-11-29T21:44:23.598Z"
     }
   ]
 }
