@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-11-29T23:24:13.979Z",
+  "updatedAt": "2026-11-29T23:24:56.167Z",
   "sections": [
     {
       "id": "groceries",
@@ -436,6 +436,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-11-29T23:24:13.550Z",
       "updatedAt": "2026-11-29T23:24:13.550Z"
+    },
+    {
+      "id": "dfa2489f-3844-456c-9107-e2201e579203",
+      "text": "Fiber oat & chocolate bars",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-11-29T23:24:55.854Z",
+      "updatedAt": "2026-11-29T23:24:55.854Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
