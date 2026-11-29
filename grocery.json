@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-11-29T23:23:28.197Z",
+  "updatedAt": "2026-11-29T23:23:44.990Z",
   "sections": [
     {
       "id": "groceries",
@@ -420,6 +420,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-11-29T23:23:27.827Z",
       "updatedAt": "2026-11-29T23:23:27.827Z"
+    },
+    {
+      "id": "fee6576d-35c2-41fd-8753-10457bd6d8ea",
+      "text": "Belvita",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-11-29T23:23:44.629Z",
+      "updatedAt": "2026-11-29T23:23:44.629Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
