@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-11-30T20:16:01.508Z",
+  "updatedAt": "2026-11-30T20:16:16.792Z",
   "sections": [
     {
       "id": "groceries",
@@ -452,6 +452,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-11-30T20:15:30.658Z",
       "updatedAt": "2026-11-30T20:15:30.658Z"
+    },
+    {
+      "id": "717de742-ace5-4125-8b16-ff4e691d2dcf",
+      "text": "Chicken",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-11-30T20:16:16.007Z",
+      "updatedAt": "2026-11-30T20:16:16.007Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
