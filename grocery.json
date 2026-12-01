@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-01T19:41:17.959Z",
+  "updatedAt": "2026-12-01T19:56:55.121Z",
   "sections": [
     {
       "id": "groceries",
@@ -636,6 +636,14 @@
       "sectionId": "target",
       "createdAt": "2026-12-01T19:41:17.623Z",
       "updatedAt": "2026-12-01T19:41:17.623Z"
+    },
+    {
+      "id": "f5fd5d08-4948-45bc-9090-52be71adc243",
+      "text": "Labels to stick to valves",
+      "done": false,
+      "sectionId": "target",
+      "createdAt": "2026-12-01T19:56:54.770Z",
+      "updatedAt": "2026-12-01T19:56:54.770Z"
     }
   ]
 }
