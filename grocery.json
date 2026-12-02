@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-01T23:46:30.346Z",
+  "updatedAt": "2026-12-02T02:11:48.924Z",
   "sections": [
     {
       "id": "groceries",
@@ -652,6 +652,14 @@
       "sectionId": "target",
       "createdAt": "2026-12-01T23:46:29.965Z",
       "updatedAt": "2026-12-01T23:46:29.965Z"
+    },
+    {
+      "id": "4c257584-2336-499d-a4b4-b9fd3f8d1274",
+      "text": "Smart water 20oz",
+      "done": false,
+      "sectionId": "target",
+      "createdAt": "2026-12-02T02:11:47.987Z",
+      "updatedAt": "2026-12-02T02:11:47.987Z"
     }
   ]
 }
