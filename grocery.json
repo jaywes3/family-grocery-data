@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-03T20:37:30.746Z",
+  "updatedAt": "2026-12-03T20:40:58.259Z",
   "sections": [
     {
       "id": "groceries",
@@ -466,10 +466,10 @@
     {
       "id": "a827c494-0c44-4d60-8a7a-45067dba4543",
       "text": "Salmon for Brody",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-03T11:49:09.480Z",
-      "updatedAt": "2026-12-03T11:49:09.480Z"
+      "updatedAt": "2026-12-03T20:39:17.803Z"
     },
     {
       "id": "d2d385a6-98af-4655-a397-de6fa468ea54",
