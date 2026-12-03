@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-03T11:49:09.839Z",
+  "updatedAt": "2026-12-03T11:49:27.790Z",
   "sections": [
     {
       "id": "groceries",
@@ -479,6 +479,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-03T11:49:09.480Z",
       "updatedAt": "2026-12-03T11:49:09.480Z"
+    },
+    {
+      "id": "d2d385a6-98af-4655-a397-de6fa468ea54",
+      "text": "Donuts",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-03T11:49:27.457Z",
+      "updatedAt": "2026-12-03T11:49:27.457Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
