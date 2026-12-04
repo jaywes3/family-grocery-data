@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-03T20:49:26.288Z",
+  "updatedAt": "2026-12-04T22:26:33.536Z",
   "sections": [
     {
       "id": "groceries",
@@ -506,6 +506,14 @@
       "createdAt": "2026-12-03T20:19:47.640Z",
       "updatedAt": "2026-12-03T20:49:25.266Z",
       "deletedAt": "2026-12-03T20:49:25.266Z"
+    },
+    {
+      "id": "fab42213-15da-4a3e-a5ad-eb627bcb107a",
+      "text": "3 lb chuck roast",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-04T22:26:33.133Z",
+      "updatedAt": "2026-12-04T22:26:33.133Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
