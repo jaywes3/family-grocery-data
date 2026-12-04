@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-04T22:29:30.467Z",
+  "updatedAt": "2026-12-04T22:29:42.833Z",
   "sections": [
     {
       "id": "groceries",
@@ -707,10 +707,11 @@
     {
       "id": "707d6cb3-ac7f-4714-9982-4a6604a82923",
       "text": "Scissors",
-      "done": false,
+      "done": true,
       "sectionId": "target",
       "createdAt": "2026-12-01T19:41:04.760Z",
-      "updatedAt": "2026-12-01T19:41:04.760Z"
+      "updatedAt": "2026-12-04T22:29:42.465Z",
+      "deletedAt": "2026-12-04T22:29:42.465Z"
     },
     {
       "id": "616edb84-c98f-449f-887a-d1d2c492c12c",
