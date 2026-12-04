@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-04T22:27:26.899Z",
+  "updatedAt": "2026-12-04T22:27:44.392Z",
   "sections": [
     {
       "id": "groceries",
@@ -522,6 +522,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-04T22:27:26.614Z",
       "updatedAt": "2026-12-04T22:27:26.614Z"
+    },
+    {
+      "id": "1e74d26f-99d1-40c6-ab3e-558cd3a98840",
+      "text": "Hoagie rolls",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-04T22:27:44.116Z",
+      "updatedAt": "2026-12-04T22:27:44.116Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
