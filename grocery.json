@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-04T22:27:44.392Z",
+  "updatedAt": "2026-12-04T22:27:47.444Z",
   "sections": [
     {
       "id": "groceries",
@@ -530,6 +530,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-04T22:27:44.116Z",
       "updatedAt": "2026-12-04T22:27:44.116Z"
+    },
+    {
+      "id": "fc5b475f-da89-441c-ab41-bf9dc496c043",
+      "text": "Provolone",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-04T22:27:47.143Z",
+      "updatedAt": "2026-12-04T22:27:47.143Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
