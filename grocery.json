@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-04T22:27:47.444Z",
+  "updatedAt": "2026-12-04T22:27:50.076Z",
   "sections": [
     {
       "id": "groceries",
@@ -538,6 +538,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-04T22:27:47.143Z",
       "updatedAt": "2026-12-04T22:27:47.143Z"
+    },
+    {
+      "id": "4aca60b5-b0fb-48de-974f-2f976f93c060",
+      "text": "Fries",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-04T22:27:49.792Z",
+      "updatedAt": "2026-12-04T22:27:49.792Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
