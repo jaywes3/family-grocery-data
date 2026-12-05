@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-05T03:04:15.530Z",
+  "updatedAt": "2026-12-05T15:32:31.469Z",
   "sections": [
     {
       "id": "groceries",
@@ -562,6 +562,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-05T03:04:15.054Z",
       "updatedAt": "2026-12-05T03:04:15.054Z"
+    },
+    {
+      "id": "9ba7e347-265e-4e48-8422-02faa2a87294",
+      "text": "Laundry detergent",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-05T15:32:31.166Z",
+      "updatedAt": "2026-12-05T15:32:31.166Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
