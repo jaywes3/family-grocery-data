@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-05T15:33:35.473Z",
+  "updatedAt": "2026-12-05T15:33:38.940Z",
   "sections": [
     {
       "id": "groceries",
@@ -282,15 +282,6 @@
       "createdAt": "2026-11-20T23:45:53.491Z",
       "updatedAt": "2026-11-21T20:03:29.248Z",
       "deletedAt": "2026-11-21T20:03:29.248Z"
-    },
-    {
-      "id": "8b3cc11a-9bba-4c1d-8001-6832a731c5a6",
-      "text": "Strawberries",
-      "done": true,
-      "sectionId": "groceries",
-      "createdAt": "2026-11-22T21:41:10.784Z",
-      "updatedAt": "2026-11-23T15:34:34.790Z",
-      "deletedAt": "2026-11-23T15:34:34.790Z"
     },
     {
       "id": "6c6d278e-a32e-4ce7-8f45-9bb90f637cea",
@@ -586,6 +577,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-05T15:33:35.148Z",
       "updatedAt": "2026-12-05T15:33:35.148Z"
+    },
+    {
+      "id": "db2bd4ba-db74-4a4f-a59c-5a045bdf1927",
+      "text": "Strawberries",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-05T15:33:38.635Z",
+      "updatedAt": "2026-12-05T15:33:38.635Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
