@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-06T22:52:17.005Z",
+  "updatedAt": "2026-12-06T22:52:19.421Z",
   "sections": [
     {
       "id": "groceries",
@@ -726,10 +726,10 @@
     {
       "id": "e2a49442-ca12-4126-90f1-10b61aee8423",
       "text": "Pantiliners",
-      "done": true,
+      "done": false,
       "sectionId": "target",
       "createdAt": "2026-11-23T15:29:55.097Z",
-      "updatedAt": "2026-12-06T22:52:15.023Z"
+      "updatedAt": "2026-12-06T22:52:19.066Z"
     },
     {
       "id": "c75b9f5d-be96-4983-9f47-42ba9d42cc23",
