@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-06T15:18:57.608Z",
+  "updatedAt": "2026-12-06T17:27:59.775Z",
   "sections": [
     {
       "id": "groceries",
@@ -797,6 +797,14 @@
       "sectionId": "target",
       "createdAt": "2026-12-06T15:18:57.311Z",
       "updatedAt": "2026-12-06T15:18:57.311Z"
+    },
+    {
+      "id": "03f23a4c-b759-4fe1-be6d-5c4f1cd523db",
+      "text": "Biom refill",
+      "done": false,
+      "sectionId": "target",
+      "createdAt": "2026-12-06T17:27:59.386Z",
+      "updatedAt": "2026-12-06T17:27:59.386Z"
     }
   ]
 }
