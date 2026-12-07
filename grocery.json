@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-06T22:52:21.361Z",
+  "updatedAt": "2026-12-07T13:07:10.321Z",
   "sections": [
     {
       "id": "groceries",
@@ -813,6 +813,14 @@
       "sectionId": "target",
       "createdAt": "2026-12-06T21:55:04.534Z",
       "updatedAt": "2026-12-06T21:55:04.534Z"
+    },
+    {
+      "id": "a97911a1-2bf7-44fb-bedc-76b7347c663f",
+      "text": "Dog treats",
+      "done": false,
+      "sectionId": "target",
+      "createdAt": "2026-12-07T13:07:10.037Z",
+      "updatedAt": "2026-12-07T13:07:10.037Z"
     }
   ]
 }
