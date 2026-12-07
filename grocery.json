@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-07T20:45:47.029Z",
+  "updatedAt": "2026-12-07T20:48:07.239Z",
   "sections": [
     {
       "id": "groceries",
@@ -814,10 +814,11 @@
     {
       "id": "758b6ede-cb40-4ba6-9642-2370a54f1d64",
       "text": "Tiny screw driver",
-      "done": false,
+      "done": true,
       "sectionId": "target",
       "createdAt": "2026-12-06T21:55:04.534Z",
-      "updatedAt": "2026-12-06T21:55:04.534Z"
+      "updatedAt": "2026-12-07T20:48:06.964Z",
+      "deletedAt": "2026-12-07T20:48:06.964Z"
     },
     {
       "id": "a97911a1-2bf7-44fb-bedc-76b7347c663f",
