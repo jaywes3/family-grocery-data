@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-07T20:43:18.852Z",
+  "updatedAt": "2026-12-07T20:45:45.080Z",
   "sections": [
     {
       "id": "groceries",
@@ -779,10 +779,10 @@
     {
       "id": "3f13eaa5-73a5-45c9-a197-839686579dc2",
       "text": "Marker case for restaurant bag",
-      "done": false,
+      "done": true,
       "sectionId": "target",
       "createdAt": "2026-12-01T23:46:29.965Z",
-      "updatedAt": "2026-12-06T22:52:19.826Z"
+      "updatedAt": "2026-12-07T20:45:44.749Z"
     },
     {
       "id": "4c257584-2336-499d-a4b4-b9fd3f8d1274",
