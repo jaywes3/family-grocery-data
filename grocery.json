@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-07T18:16:21.971Z",
+  "updatedAt": "2026-12-07T18:17:24.949Z",
   "sections": [
     {
       "id": "groceries",
@@ -742,10 +742,10 @@
     {
       "id": "c50cbd04-8ec1-4091-af6e-888d28ac25ed",
       "text": "Olipop",
-      "done": false,
+      "done": true,
       "sectionId": "target",
       "createdAt": "2026-11-30T23:04:43.213Z",
-      "updatedAt": "2026-12-06T22:52:19.593Z"
+      "updatedAt": "2026-12-07T18:17:24.386Z"
     },
     {
       "id": "707d6cb3-ac7f-4714-9982-4a6604a82923",
