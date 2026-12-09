@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-07T20:48:07.239Z",
+  "updatedAt": "2026-12-09T22:11:42.547Z",
   "sections": [
     {
       "id": "groceries",
@@ -302,15 +302,6 @@
       "deletedAt": "2026-11-23T15:29:48.183Z"
     },
     {
-      "id": "c409f2a1-1d34-4671-9dd7-a24f1a707f48",
-      "text": "Chicken nuggets",
-      "done": true,
-      "sectionId": "groceries",
-      "createdAt": "2026-11-22T22:53:32.280Z",
-      "updatedAt": "2026-11-23T15:34:34.790Z",
-      "deletedAt": "2026-11-23T15:34:34.790Z"
-    },
-    {
       "id": "42de285f-c099-4026-8234-79d4a58452c3",
       "text": "Garlic & herb laughing cow cheese",
       "done": true,
@@ -597,6 +588,14 @@
       "createdAt": "2026-12-05T15:33:38.635Z",
       "updatedAt": "2026-12-06T15:18:51.413Z",
       "deletedAt": "2026-12-06T15:18:51.413Z"
+    },
+    {
+      "id": "8a4ae6ba-f0da-4f39-8602-45cb4fbb965d",
+      "text": "Chicken nuggets",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-09T22:11:42.162Z",
+      "updatedAt": "2026-12-09T22:11:42.162Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
