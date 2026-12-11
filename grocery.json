@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-11T03:44:14.671Z",
+  "updatedAt": "2026-12-11T12:19:57.660Z",
   "sections": [
     {
       "id": "groceries",
@@ -612,6 +612,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-11T03:44:14.293Z",
       "updatedAt": "2026-12-11T03:44:14.293Z"
+    },
+    {
+      "id": "73c2a71c-04b0-4922-bb30-d1ffec65b413",
+      "text": "Cinnamon waffles",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-11T12:19:56.839Z",
+      "updatedAt": "2026-12-11T12:19:56.839Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
