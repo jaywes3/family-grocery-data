@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-12T22:14:14.713Z",
+  "updatedAt": "2026-12-12T22:22:40.896Z",
   "sections": [
     {
       "id": "groceries",
@@ -655,6 +655,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-12T22:14:14.361Z",
       "updatedAt": "2026-12-12T22:14:14.361Z"
+    },
+    {
+      "id": "806555b2-cd70-4f99-a215-11bc1f7a7fb5",
+      "text": "Avocado oil",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:22:40.564Z",
+      "updatedAt": "2026-12-12T22:22:40.564Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
