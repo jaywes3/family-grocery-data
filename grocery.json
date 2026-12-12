@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-12T20:06:09.096Z",
+  "updatedAt": "2026-12-12T20:06:52.758Z",
   "sections": [
     {
       "id": "groceries",
@@ -583,10 +583,10 @@
     {
       "id": "8a4ae6ba-f0da-4f39-8602-45cb4fbb965d",
       "text": "Chicken nuggets",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-09T22:11:42.162Z",
-      "updatedAt": "2026-12-09T22:11:42.162Z"
+      "updatedAt": "2026-12-12T20:06:52.405Z"
     },
     {
       "id": "85b94517-deed-40d4-ad49-4c7219dc8ea1",
