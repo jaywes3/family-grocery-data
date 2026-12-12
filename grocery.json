@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-12T15:36:25.864Z",
+  "updatedAt": "2026-12-12T15:37:44.313Z",
   "sections": [
     {
       "id": "groceries",
@@ -599,10 +599,11 @@
     {
       "id": "6dc4558a-5f84-4571-8303-9487c2347e32",
       "text": "Nivea lotion",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-11T03:44:14.293Z",
-      "updatedAt": "2026-12-11T03:44:14.293Z"
+      "updatedAt": "2026-12-12T15:37:43.978Z",
+      "deletedAt": "2026-12-12T15:37:43.978Z"
     },
     {
       "id": "73c2a71c-04b0-4922-bb30-d1ffec65b413",
