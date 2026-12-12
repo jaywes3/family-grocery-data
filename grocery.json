@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-12T22:45:28.574Z",
+  "updatedAt": "2026-12-12T22:45:42.298Z",
   "sections": [
     {
       "id": "groceries",
@@ -696,6 +696,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-12T22:45:18.439Z",
       "updatedAt": "2026-12-12T22:45:18.439Z"
+    },
+    {
+      "id": "42576b14-80ac-40ea-ad2a-df3774ff9b74",
+      "text": "Ritz crackers",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:45:41.991Z",
+      "updatedAt": "2026-12-12T22:45:41.991Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
