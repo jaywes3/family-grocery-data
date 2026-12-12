@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-12T22:44:57.640Z",
+  "updatedAt": "2026-12-12T22:45:01.228Z",
   "sections": [
     {
       "id": "groceries",
@@ -671,6 +671,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-12T22:44:57.250Z",
       "updatedAt": "2026-12-12T22:44:57.250Z"
+    },
+    {
+      "id": "980794e1-7636-4324-902a-ba28d838d042",
+      "text": "Tortillas",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:45:00.800Z",
+      "updatedAt": "2026-12-12T22:45:00.800Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
