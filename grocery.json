@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-12T22:22:40.896Z",
+  "updatedAt": "2026-12-12T22:44:57.640Z",
   "sections": [
     {
       "id": "groceries",
@@ -663,6 +663,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-12T22:22:40.564Z",
       "updatedAt": "2026-12-12T22:22:40.564Z"
+    },
+    {
+      "id": "867938de-5681-4f34-ab22-5c4468e0ec82",
+      "text": "Ground beef",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:44:57.250Z",
+      "updatedAt": "2026-12-12T22:44:57.250Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
