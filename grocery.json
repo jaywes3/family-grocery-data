@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-12T15:34:48.477Z",
+  "updatedAt": "2026-12-12T15:34:54.878Z",
   "sections": [
     {
       "id": "groceries",
@@ -620,6 +620,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-11T12:19:56.839Z",
       "updatedAt": "2026-12-11T12:19:56.839Z"
+    },
+    {
+      "id": "da5433a6-884e-43ad-a520-01344c170258",
+      "text": "Goodles",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T15:34:54.524Z",
+      "updatedAt": "2026-12-12T15:34:54.524Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
