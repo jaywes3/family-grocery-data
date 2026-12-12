@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-12T15:35:24.661Z",
+  "updatedAt": "2026-12-12T15:35:45.099Z",
   "sections": [
     {
       "id": "groceries",
@@ -627,6 +627,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-12T15:35:24.289Z",
       "updatedAt": "2026-12-12T15:35:24.289Z"
+    },
+    {
+      "id": "792bce72-1808-4ae0-b84f-43ea18e7f569",
+      "text": "Drain deodorizer",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T15:35:44.150Z",
+      "updatedAt": "2026-12-12T15:35:44.150Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
