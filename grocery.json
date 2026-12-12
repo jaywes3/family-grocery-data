@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-12T20:13:07.168Z",
+  "updatedAt": "2026-12-12T22:13:51.711Z",
   "sections": [
     {
       "id": "groceries",
@@ -639,6 +639,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-12T15:35:44.150Z",
       "updatedAt": "2026-12-12T15:35:44.150Z"
+    },
+    {
+      "id": "53546a92-3166-48cc-97a3-b31f770c3df9",
+      "text": "Cow ear",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:13:51.376Z",
+      "updatedAt": "2026-12-12T22:13:51.376Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
