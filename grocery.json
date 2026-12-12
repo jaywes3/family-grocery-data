@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-12T22:47:10.033Z",
+  "updatedAt": "2026-12-12T22:47:13.225Z",
   "sections": [
     {
       "id": "groceries",
@@ -712,6 +712,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-12T22:47:09.725Z",
       "updatedAt": "2026-12-12T22:47:09.725Z"
+    },
+    {
+      "id": "5e8906b9-f8fe-4032-bda6-96a8c1dd262e",
+      "text": "Egg noodles",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:47:12.793Z",
+      "updatedAt": "2026-12-12T22:47:12.793Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
