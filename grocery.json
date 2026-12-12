@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-12T22:45:13.354Z",
+  "updatedAt": "2026-12-12T22:45:18.737Z",
   "sections": [
     {
       "id": "groceries",
@@ -687,6 +687,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-12T22:45:12.950Z",
       "updatedAt": "2026-12-12T22:45:12.950Z"
+    },
+    {
+      "id": "564cbf81-de9a-4682-8a45-f301fde8752f",
+      "text": "Black bean corn salsa",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:45:18.439Z",
+      "updatedAt": "2026-12-12T22:45:18.439Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
