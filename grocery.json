@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-13T02:12:42.606Z",
+  "updatedAt": "2026-12-13T02:12:46.773Z",
   "sections": [
     {
       "id": "groceries",
@@ -592,10 +592,11 @@
     {
       "id": "85b94517-deed-40d4-ad49-4c7219dc8ea1",
       "text": "Body wash",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-11T01:24:03.102Z",
-      "updatedAt": "2026-12-11T01:24:03.102Z"
+      "updatedAt": "2026-12-13T02:12:46.489Z",
+      "deletedAt": "2026-12-13T02:12:46.489Z"
     },
     {
       "id": "6dc4558a-5f84-4571-8303-9487c2347e32",
