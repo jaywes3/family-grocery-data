@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-13T02:12:46.773Z",
+  "updatedAt": "2026-12-13T02:13:07.996Z",
   "sections": [
     {
       "id": "groceries",
@@ -721,6 +721,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-12T22:47:12.793Z",
       "updatedAt": "2026-12-12T22:47:12.793Z"
+    },
+    {
+      "id": "92b0d5ed-6ccd-4d1d-a281-98342f283db8",
+      "text": "Parmesan garlic wing sauce",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-13T02:13:07.635Z",
+      "updatedAt": "2026-12-13T02:13:07.635Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
