@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-13T02:35:00.143Z",
+  "updatedAt": "2026-12-13T02:35:10.788Z",
   "sections": [
     {
       "id": "groceries",
@@ -40,6 +40,149 @@
     }
   ],
   "items": [
+    {
+      "id": "792bce72-1808-4ae0-b84f-43ea18e7f569",
+      "text": "Drain deodorizer",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T15:35:44.150Z",
+      "updatedAt": "2026-12-12T15:35:44.150Z",
+      "sortOrder": 0,
+      "sortUpdatedAt": "2026-12-13T02:35:10.492Z",
+      "sortRevision": "080878a2-8d39-4192-bdc5-c681132088e2"
+    },
+    {
+      "id": "53546a92-3166-48cc-97a3-b31f770c3df9",
+      "text": "Cow ear",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:13:51.376Z",
+      "updatedAt": "2026-12-12T22:13:51.376Z",
+      "sortOrder": 1,
+      "sortUpdatedAt": "2026-12-13T02:35:10.492Z",
+      "sortRevision": "080878a2-8d39-4192-bdc5-c681132088e2"
+    },
+    {
+      "id": "81cc6fe5-cf5b-4d9d-8a09-8565c6bbbf9e",
+      "text": "Gummy bears",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:14:14.361Z",
+      "updatedAt": "2026-12-12T22:14:14.361Z",
+      "sortOrder": 2,
+      "sortUpdatedAt": "2026-12-13T02:35:10.492Z",
+      "sortRevision": "080878a2-8d39-4192-bdc5-c681132088e2"
+    },
+    {
+      "id": "806555b2-cd70-4f99-a215-11bc1f7a7fb5",
+      "text": "Avocado oil",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:22:40.564Z",
+      "updatedAt": "2026-12-12T22:22:40.564Z",
+      "sortOrder": 3,
+      "sortUpdatedAt": "2026-12-13T02:35:10.492Z",
+      "sortRevision": "080878a2-8d39-4192-bdc5-c681132088e2"
+    },
+    {
+      "id": "867938de-5681-4f34-ab22-5c4468e0ec82",
+      "text": "Ground beef",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:44:57.250Z",
+      "updatedAt": "2026-12-12T22:44:57.250Z",
+      "sortOrder": 4,
+      "sortUpdatedAt": "2026-12-13T02:35:10.492Z",
+      "sortRevision": "080878a2-8d39-4192-bdc5-c681132088e2"
+    },
+    {
+      "id": "980794e1-7636-4324-902a-ba28d838d042",
+      "text": "Tortillas",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:45:00.800Z",
+      "updatedAt": "2026-12-12T22:45:00.800Z",
+      "sortOrder": 5,
+      "sortUpdatedAt": "2026-12-13T02:35:10.492Z",
+      "sortRevision": "080878a2-8d39-4192-bdc5-c681132088e2"
+    },
+    {
+      "id": "47302c85-641a-475d-874e-8443c4c3441d",
+      "text": "Cheddar cheese (block)",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:45:12.950Z",
+      "updatedAt": "2026-12-12T22:45:12.950Z",
+      "sortOrder": 6,
+      "sortUpdatedAt": "2026-12-13T02:35:10.492Z",
+      "sortRevision": "080878a2-8d39-4192-bdc5-c681132088e2"
+    },
+    {
+      "id": "564cbf81-de9a-4682-8a45-f301fde8752f",
+      "text": "Black bean corn salsa",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:45:18.439Z",
+      "updatedAt": "2026-12-12T22:45:18.439Z",
+      "sortOrder": 7,
+      "sortUpdatedAt": "2026-12-13T02:35:10.492Z",
+      "sortRevision": "080878a2-8d39-4192-bdc5-c681132088e2"
+    },
+    {
+      "id": "42576b14-80ac-40ea-ad2a-df3774ff9b74",
+      "text": "Ritz crackers",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:45:41.991Z",
+      "updatedAt": "2026-12-12T22:45:41.991Z",
+      "sortOrder": 8,
+      "sortUpdatedAt": "2026-12-13T02:35:10.492Z",
+      "sortRevision": "080878a2-8d39-4192-bdc5-c681132088e2"
+    },
+    {
+      "id": "ce7dcbe4-e7ae-4fd9-a20d-94479066b41a",
+      "text": "Protein pasta",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:47:09.725Z",
+      "updatedAt": "2026-12-12T22:47:09.725Z",
+      "sortOrder": 9,
+      "sortUpdatedAt": "2026-12-13T02:35:10.492Z",
+      "sortRevision": "080878a2-8d39-4192-bdc5-c681132088e2"
+    },
+    {
+      "id": "5e8906b9-f8fe-4032-bda6-96a8c1dd262e",
+      "text": "Egg noodles",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:47:12.793Z",
+      "updatedAt": "2026-12-12T22:47:12.793Z",
+      "sortOrder": 10,
+      "sortUpdatedAt": "2026-12-13T02:35:10.492Z",
+      "sortRevision": "080878a2-8d39-4192-bdc5-c681132088e2"
+    },
+    {
+      "id": "8ecb7196-53f0-412e-9cac-d120e8f2bb32",
+      "text": "Chicken",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-13T02:34:59.797Z",
+      "updatedAt": "2026-12-13T02:34:59.797Z",
+      "sortOrder": 11,
+      "sortUpdatedAt": "2026-12-13T02:35:10.492Z",
+      "sortRevision": "080878a2-8d39-4192-bdc5-c681132088e2"
+    },
+    {
+      "id": "92b0d5ed-6ccd-4d1d-a281-98342f283db8",
+      "text": "Parmesan garlic wing sauce",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-13T02:13:07.635Z",
+      "updatedAt": "2026-12-13T02:13:07.635Z",
+      "sortOrder": 12,
+      "sortUpdatedAt": "2026-12-13T02:35:10.492Z",
+      "sortRevision": "080878a2-8d39-4192-bdc5-c681132088e2"
+    },
     {
       "id": "fd325b63-c0e9-4a25-90d8-34184ca3e24f",
       "text": "Pico",
@@ -624,110 +767,6 @@
       "createdAt": "2026-12-12T15:35:24.289Z",
       "updatedAt": "2026-12-12T22:45:28.246Z",
       "deletedAt": "2026-12-12T22:45:28.246Z"
-    },
-    {
-      "id": "792bce72-1808-4ae0-b84f-43ea18e7f569",
-      "text": "Drain deodorizer",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-12T15:35:44.150Z",
-      "updatedAt": "2026-12-12T15:35:44.150Z"
-    },
-    {
-      "id": "53546a92-3166-48cc-97a3-b31f770c3df9",
-      "text": "Cow ear",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-12T22:13:51.376Z",
-      "updatedAt": "2026-12-12T22:13:51.376Z"
-    },
-    {
-      "id": "81cc6fe5-cf5b-4d9d-8a09-8565c6bbbf9e",
-      "text": "Gummy bears",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-12T22:14:14.361Z",
-      "updatedAt": "2026-12-12T22:14:14.361Z"
-    },
-    {
-      "id": "806555b2-cd70-4f99-a215-11bc1f7a7fb5",
-      "text": "Avocado oil",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-12T22:22:40.564Z",
-      "updatedAt": "2026-12-12T22:22:40.564Z"
-    },
-    {
-      "id": "867938de-5681-4f34-ab22-5c4468e0ec82",
-      "text": "Ground beef",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-12T22:44:57.250Z",
-      "updatedAt": "2026-12-12T22:44:57.250Z"
-    },
-    {
-      "id": "980794e1-7636-4324-902a-ba28d838d042",
-      "text": "Tortillas",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-12T22:45:00.800Z",
-      "updatedAt": "2026-12-12T22:45:00.800Z"
-    },
-    {
-      "id": "47302c85-641a-475d-874e-8443c4c3441d",
-      "text": "Cheddar cheese (block)",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-12T22:45:12.950Z",
-      "updatedAt": "2026-12-12T22:45:12.950Z"
-    },
-    {
-      "id": "564cbf81-de9a-4682-8a45-f301fde8752f",
-      "text": "Black bean corn salsa",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-12T22:45:18.439Z",
-      "updatedAt": "2026-12-12T22:45:18.439Z"
-    },
-    {
-      "id": "42576b14-80ac-40ea-ad2a-df3774ff9b74",
-      "text": "Ritz crackers",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-12T22:45:41.991Z",
-      "updatedAt": "2026-12-12T22:45:41.991Z"
-    },
-    {
-      "id": "ce7dcbe4-e7ae-4fd9-a20d-94479066b41a",
-      "text": "Protein pasta",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-12T22:47:09.725Z",
-      "updatedAt": "2026-12-12T22:47:09.725Z"
-    },
-    {
-      "id": "5e8906b9-f8fe-4032-bda6-96a8c1dd262e",
-      "text": "Egg noodles",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-12T22:47:12.793Z",
-      "updatedAt": "2026-12-12T22:47:12.793Z"
-    },
-    {
-      "id": "92b0d5ed-6ccd-4d1d-a281-98342f283db8",
-      "text": "Parmesan garlic wing sauce",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-13T02:13:07.635Z",
-      "updatedAt": "2026-12-13T02:13:07.635Z"
-    },
-    {
-      "id": "8ecb7196-53f0-412e-9cac-d120e8f2bb32",
-      "text": "Chicken",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-13T02:34:59.797Z",
-      "updatedAt": "2026-12-13T02:34:59.797Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
