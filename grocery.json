@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-13T20:10:54.638Z",
+  "updatedAt": "2026-12-13T20:10:56.275Z",
   "sections": [
     {
       "id": "groceries",
@@ -114,10 +114,11 @@
       "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-12T22:47:12.793Z",
-      "updatedAt": "2026-12-13T20:10:52.464Z",
+      "updatedAt": "2026-12-13T20:10:54.764Z",
       "sortOrder": 6,
       "sortUpdatedAt": "2026-12-13T02:36:20.465Z",
-      "sortRevision": "daf77e68-2b0f-41ea-9c82-15736d081367"
+      "sortRevision": "daf77e68-2b0f-41ea-9c82-15736d081367",
+      "deletedAt": "2026-12-13T20:10:54.763Z"
     },
     {
       "id": "980794e1-7636-4324-902a-ba28d838d042",
@@ -161,10 +162,11 @@
       "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-12T22:45:41.991Z",
-      "updatedAt": "2026-12-13T20:10:54.095Z",
+      "updatedAt": "2026-12-13T20:10:55.778Z",
       "sortOrder": 10,
       "sortUpdatedAt": "2026-12-13T02:36:20.465Z",
-      "sortRevision": "daf77e68-2b0f-41ea-9c82-15736d081367"
+      "sortRevision": "daf77e68-2b0f-41ea-9c82-15736d081367",
+      "deletedAt": "2026-12-13T20:10:55.778Z"
     },
     {
       "id": "ce7dcbe4-e7ae-4fd9-a20d-94479066b41a",
