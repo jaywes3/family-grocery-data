@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-13T20:24:36.320Z",
+  "updatedAt": "2026-12-13T21:52:45.930Z",
   "sections": [
     {
       "id": "groceries",
@@ -1046,6 +1046,14 @@
       "createdAt": "2026-12-12T15:36:25.507Z",
       "updatedAt": "2026-12-12T20:07:05.586Z",
       "deletedAt": "2026-12-12T20:07:05.586Z"
+    },
+    {
+      "id": "49cf223e-6318-48b6-b44c-a23afd040394",
+      "text": "Underpants",
+      "done": false,
+      "sectionId": "target",
+      "createdAt": "2026-12-13T21:52:45.534Z",
+      "updatedAt": "2026-12-13T21:52:45.534Z"
     }
   ]
 }
