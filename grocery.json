@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-13T02:35:37.232Z",
+  "updatedAt": "2026-12-13T02:35:59.285Z",
   "sections": [
     {
       "id": "groceries",
@@ -152,11 +152,11 @@
     },
     {
       "id": "42576b14-80ac-40ea-ad2a-df3774ff9b74",
-      "text": "Ritz crackers",
+      "text": "Panko crumbs",
       "done": false,
       "sectionId": "groceries",
       "createdAt": "2026-12-12T22:45:41.991Z",
-      "updatedAt": "2026-12-12T22:45:41.991Z",
+      "updatedAt": "2026-12-13T02:35:58.977Z",
       "sortOrder": 10,
       "sortUpdatedAt": "2026-12-13T02:35:36.799Z",
       "sortRevision": "165c9393-0c93-491b-9c9b-5cb2ea667b22"
