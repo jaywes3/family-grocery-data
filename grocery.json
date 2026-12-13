@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-13T20:04:57.791Z",
+  "updatedAt": "2026-12-13T20:05:01.864Z",
   "sections": [
     {
       "id": "groceries",
@@ -133,13 +133,14 @@
     {
       "id": "47302c85-641a-475d-874e-8443c4c3441d",
       "text": "Cheddar cheese (block)",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-12T22:45:12.950Z",
-      "updatedAt": "2026-12-12T22:45:12.950Z",
+      "updatedAt": "2026-12-13T20:05:01.523Z",
       "sortOrder": 8,
       "sortUpdatedAt": "2026-12-13T02:36:20.465Z",
-      "sortRevision": "daf77e68-2b0f-41ea-9c82-15736d081367"
+      "sortRevision": "daf77e68-2b0f-41ea-9c82-15736d081367",
+      "deletedAt": "2026-12-13T20:05:01.523Z"
     },
     {
       "id": "564cbf81-de9a-4682-8a45-f301fde8752f",
