@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-12T22:47:13.225Z",
+  "updatedAt": "2026-12-13T02:12:42.606Z",
   "sections": [
     {
       "id": "groceries",
@@ -964,10 +964,11 @@
     {
       "id": "4fad70c4-ba25-4d26-ab76-7f81dd9e4dd6",
       "text": "Face wash",
-      "done": false,
+      "done": true,
       "sectionId": "target",
       "createdAt": "2026-12-11T01:24:08.641Z",
-      "updatedAt": "2026-12-11T01:24:08.641Z"
+      "updatedAt": "2026-12-13T02:12:42.353Z",
+      "deletedAt": "2026-12-13T02:12:42.352Z"
     },
     {
       "id": "852e0470-ff32-450c-a285-60e284feb596",
