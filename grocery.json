@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-14T01:39:46.986Z",
+  "updatedAt": "2026-12-14T01:39:52.962Z",
   "sections": [
     {
       "id": "groceries",
@@ -1065,6 +1065,14 @@
       "createdAt": "2026-12-13T21:52:48.737Z",
       "updatedAt": "2026-12-14T01:39:45.893Z",
       "deletedAt": "2026-12-14T01:39:45.893Z"
+    },
+    {
+      "id": "85164b15-28b4-4f6c-9cc5-f7f586b75d08",
+      "text": "5T pants",
+      "done": false,
+      "sectionId": "target",
+      "createdAt": "2026-12-14T01:39:52.635Z",
+      "updatedAt": "2026-12-14T01:39:52.635Z"
     }
   ]
 }
