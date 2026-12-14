@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-14T01:39:45.413Z",
+  "updatedAt": "2026-12-14T01:39:46.986Z",
   "sections": [
     {
       "id": "groceries",
@@ -1060,10 +1060,11 @@
     {
       "id": "3680896b-2674-4994-8e6f-45e0688cfa01",
       "text": "Shoes",
-      "done": false,
+      "done": true,
       "sectionId": "target",
       "createdAt": "2026-12-13T21:52:48.737Z",
-      "updatedAt": "2026-12-13T21:52:48.737Z"
+      "updatedAt": "2026-12-14T01:39:45.893Z",
+      "deletedAt": "2026-12-14T01:39:45.893Z"
     }
   ]
 }
