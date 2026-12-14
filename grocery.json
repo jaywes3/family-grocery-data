@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-13T21:52:49.101Z",
+  "updatedAt": "2026-12-14T01:39:43.805Z",
   "sections": [
     {
       "id": "groceries",
@@ -917,10 +917,11 @@
     {
       "id": "c75b9f5d-be96-4983-9f47-42ba9d42cc23",
       "text": "Blue juice boxes for auston",
-      "done": false,
+      "done": true,
       "sectionId": "target",
       "createdAt": "2026-11-29T21:44:23.598Z",
-      "updatedAt": "2026-12-06T22:52:19.342Z"
+      "updatedAt": "2026-12-14T01:39:43.515Z",
+      "deletedAt": "2026-12-14T01:39:43.515Z"
     },
     {
       "id": "c50cbd04-8ec1-4091-af6e-888d28ac25ed",
