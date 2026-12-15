@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-15T03:21:32.860Z",
+  "updatedAt": "2026-12-15T03:21:45.636Z",
   "sections": [
     {
       "id": "groceries",
@@ -783,10 +783,11 @@
     {
       "id": "03a6caa0-08e3-4169-8198-18e7d1243104",
       "text": "Honey mustard",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-14T17:08:53.750Z",
-      "updatedAt": "2026-12-14T17:08:53.750Z"
+      "updatedAt": "2026-12-15T03:21:45.363Z",
+      "deletedAt": "2026-12-15T03:21:45.362Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
