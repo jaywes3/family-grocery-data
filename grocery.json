@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-14T17:08:54.225Z",
+  "updatedAt": "2026-12-15T03:21:32.860Z",
   "sections": [
     {
       "id": "groceries",
@@ -1081,6 +1081,14 @@
       "sectionId": "target",
       "createdAt": "2026-12-14T01:39:52.635Z",
       "updatedAt": "2026-12-14T01:39:52.635Z"
+    },
+    {
+      "id": "3f900827-c0e3-4c99-a02a-e467ca8ac443",
+      "text": "Stain pen",
+      "done": false,
+      "sectionId": "target",
+      "createdAt": "2026-12-15T03:21:32.615Z",
+      "updatedAt": "2026-12-15T03:21:32.615Z"
     }
   ]
 }
