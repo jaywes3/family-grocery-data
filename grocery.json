@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-15T03:21:45.636Z",
+  "updatedAt": "2026-12-15T03:25:29.875Z",
   "sections": [
     {
       "id": "groceries",
@@ -788,6 +788,14 @@
       "createdAt": "2026-12-14T17:08:53.750Z",
       "updatedAt": "2026-12-15T03:21:45.363Z",
       "deletedAt": "2026-12-15T03:21:45.362Z"
+    },
+    {
+      "id": "9d921ecf-72c6-4dca-b8ac-333795c94862",
+      "text": "Snap & go kleenex",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-15T03:25:29.604Z",
+      "updatedAt": "2026-12-15T03:25:29.604Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
