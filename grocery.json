@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-17T22:59:03.292Z",
+  "updatedAt": "2026-12-18T16:25:14.692Z",
   "sections": [
     {
       "id": "groceries",
@@ -1106,6 +1106,14 @@
       "sectionId": "target",
       "createdAt": "2026-12-15T03:21:32.615Z",
       "updatedAt": "2026-12-15T03:21:32.615Z"
+    },
+    {
+      "id": "cf4eb760-6f90-4fed-a356-e286013719a2",
+      "text": "Mini Clorox wipes",
+      "done": false,
+      "sectionId": "target",
+      "createdAt": "2026-12-18T16:25:14.318Z",
+      "updatedAt": "2026-12-18T16:25:14.318Z"
     }
   ]
 }
