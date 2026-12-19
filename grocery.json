@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-19T22:39:45.292Z",
+  "updatedAt": "2026-12-19T22:56:02.392Z",
   "sections": [
     {
       "id": "groceries",
@@ -878,6 +878,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-19T22:38:57.100Z",
       "updatedAt": "2026-12-19T22:38:57.100Z"
+    },
+    {
+      "id": "c46b0b96-54c1-4cbb-bd2f-0d2fa4141459",
+      "text": "Biscuits",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-19T22:56:02.113Z",
+      "updatedAt": "2026-12-19T22:56:02.113Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
