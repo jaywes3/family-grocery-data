@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-19T16:21:52.702Z",
+  "updatedAt": "2026-12-19T16:24:21.222Z",
   "sections": [
     {
       "id": "groceries",
@@ -1157,10 +1157,10 @@
     {
       "id": "3fc4f416-3ef8-4415-84b2-bdb556af1276",
       "text": "Xmas tissue",
-      "done": false,
+      "done": true,
       "sectionId": "target",
       "createdAt": "2026-12-19T14:05:52.725Z",
-      "updatedAt": "2026-12-19T14:05:52.725Z"
+      "updatedAt": "2026-12-19T16:24:20.932Z"
     },
     {
       "id": "3a883d92-bbd4-4aa8-bc26-da081f3a7e60",
