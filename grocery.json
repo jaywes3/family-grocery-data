@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-19T22:18:05.764Z",
+  "updatedAt": "2026-12-19T22:22:38.343Z",
   "sections": [
     {
       "id": "groceries",
@@ -643,15 +643,6 @@
       "deletedAt": "2026-12-05T16:03:52.672Z"
     },
     {
-      "id": "4aca60b5-b0fb-48de-974f-2f976f93c060",
-      "text": "Fries",
-      "done": true,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-04T22:27:49.792Z",
-      "updatedAt": "2026-12-05T16:19:38.508Z",
-      "deletedAt": "2026-12-05T16:19:38.508Z"
-    },
-    {
       "id": "0f48673a-e07c-4eed-89aa-320714d4c34d",
       "text": "Scissors",
       "done": true,
@@ -864,6 +855,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-19T22:18:05.464Z",
       "updatedAt": "2026-12-19T22:18:05.464Z"
+    },
+    {
+      "id": "a7250a64-c24f-4542-b0b1-e34fed5376fe",
+      "text": "Fries",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-19T22:22:37.991Z",
+      "updatedAt": "2026-12-19T22:22:37.991Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
