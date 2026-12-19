@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-19T14:04:46.459Z",
+  "updatedAt": "2026-12-19T14:04:52.880Z",
   "sections": [
     {
       "id": "groceries",
@@ -1010,15 +1010,6 @@
       "updatedAt": "2026-12-02T02:11:47.987Z"
     },
     {
-      "id": "01798020-64ed-4db8-9009-4f9f9b27049b",
-      "text": "Milk",
-      "done": true,
-      "sectionId": "target",
-      "createdAt": "2026-12-06T15:18:57.311Z",
-      "updatedAt": "2026-12-07T18:24:30.270Z",
-      "deletedAt": "2026-12-07T18:24:30.270Z"
-    },
-    {
       "id": "03f23a4c-b759-4fe1-be6d-5c4f1cd523db",
       "text": "Biom refill",
       "done": true,
@@ -1130,6 +1121,14 @@
       "sectionId": "target",
       "createdAt": "2026-12-19T14:04:46.183Z",
       "updatedAt": "2026-12-19T14:04:46.183Z"
+    },
+    {
+      "id": "52f4112c-2846-4d6e-b561-cb89411c15c8",
+      "text": "Milk",
+      "done": false,
+      "sectionId": "target",
+      "createdAt": "2026-12-19T14:04:52.587Z",
+      "updatedAt": "2026-12-19T14:04:52.587Z"
     }
   ]
 }
