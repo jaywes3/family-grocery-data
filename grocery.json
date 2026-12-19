@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-19T19:02:42.633Z",
+  "updatedAt": "2026-12-19T20:34:38.736Z",
   "sections": [
     {
       "id": "groceries",
@@ -848,6 +848,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-19T19:02:42.346Z",
       "updatedAt": "2026-12-19T19:02:42.346Z"
+    },
+    {
+      "id": "9d7a1505-1f54-4c75-b49c-c5f1e7eaac7b",
+      "text": "Poop prize candy",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-19T20:34:38.374Z",
+      "updatedAt": "2026-12-19T20:34:38.374Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
