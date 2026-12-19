@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-19T22:32:49.265Z",
+  "updatedAt": "2026-12-19T22:38:57.472Z",
   "sections": [
     {
       "id": "groceries",
@@ -879,6 +879,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-19T22:32:48.922Z",
       "updatedAt": "2026-12-19T22:32:48.922Z"
+    },
+    {
+      "id": "df5fcfdc-da4b-4d1c-aad8-b483e3e1b33b",
+      "text": "2 cans beef consommé",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-19T22:38:57.100Z",
+      "updatedAt": "2026-12-19T22:38:57.100Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
