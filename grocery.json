@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-19T22:22:47.834Z",
+  "updatedAt": "2026-12-19T22:32:49.265Z",
   "sections": [
     {
       "id": "groceries",
@@ -871,6 +871,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-19T22:22:47.508Z",
       "updatedAt": "2026-12-19T22:22:47.508Z"
+    },
+    {
+      "id": "8e68df45-f53a-47b8-861a-2be71060798a",
+      "text": "Cornbread",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-19T22:32:48.922Z",
+      "updatedAt": "2026-12-19T22:32:48.922Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
