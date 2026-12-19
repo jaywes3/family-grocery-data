@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-19T19:00:30.769Z",
+  "updatedAt": "2026-12-19T19:00:32.684Z",
   "sections": [
     {
       "id": "groceries",
@@ -801,10 +801,11 @@
     {
       "id": "8b8567a8-3dde-4b57-b42e-09c3d6def50d",
       "text": "Sprite",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-17T22:59:02.912Z",
-      "updatedAt": "2026-12-17T22:59:02.912Z"
+      "updatedAt": "2026-12-19T19:00:31.389Z",
+      "deletedAt": "2026-12-19T19:00:31.389Z"
     },
     {
       "id": "fb9b963a-b56f-477d-81cb-54ed20be2a84",
