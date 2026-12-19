@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-19T22:22:38.343Z",
+  "updatedAt": "2026-12-19T22:22:47.834Z",
   "sections": [
     {
       "id": "groceries",
@@ -863,6 +863,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-19T22:22:37.991Z",
       "updatedAt": "2026-12-19T22:22:37.991Z"
+    },
+    {
+      "id": "83dafede-8c20-4d58-a4d4-79826eb41a3c",
+      "text": "French dip bread",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-19T22:22:47.508Z",
+      "updatedAt": "2026-12-19T22:22:47.508Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
