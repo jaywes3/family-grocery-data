@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-19T19:02:31.606Z",
+  "updatedAt": "2026-12-19T19:02:42.633Z",
   "sections": [
     {
       "id": "groceries",
@@ -840,6 +840,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-19T19:02:31.349Z",
       "updatedAt": "2026-12-19T19:02:31.349Z"
+    },
+    {
+      "id": "2ee35d4c-7837-448d-a187-34eb32723a64",
+      "text": "Green onions",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-19T19:02:42.346Z",
+      "updatedAt": "2026-12-19T19:02:42.346Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
