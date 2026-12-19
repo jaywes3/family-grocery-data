@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-19T19:00:54.842Z",
+  "updatedAt": "2026-12-19T19:01:29.297Z",
   "sections": [
     {
       "id": "groceries",
@@ -1139,10 +1139,11 @@
     {
       "id": "a8cc9605-ec98-4a74-880d-001d399a8a12",
       "text": "Dinner for tonight",
-      "done": false,
+      "done": true,
       "sectionId": "target",
       "createdAt": "2026-12-19T14:04:46.183Z",
-      "updatedAt": "2026-12-19T14:04:46.183Z"
+      "updatedAt": "2026-12-19T19:01:29.042Z",
+      "deletedAt": "2026-12-19T19:01:29.042Z"
     },
     {
       "id": "52f4112c-2846-4d6e-b561-cb89411c15c8",
