@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-19T19:00:38.444Z",
+  "updatedAt": "2026-12-19T19:00:54.842Z",
   "sections": [
     {
       "id": "groceries",
@@ -822,6 +822,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-19T19:00:38.140Z",
       "updatedAt": "2026-12-19T19:00:38.140Z"
+    },
+    {
+      "id": "487d2bb5-7333-4a1f-8d81-6bdf12d4630b",
+      "text": "Eggs",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-19T19:00:54.579Z",
+      "updatedAt": "2026-12-19T19:00:54.579Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
