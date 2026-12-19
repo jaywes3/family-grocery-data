@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-19T19:01:29.297Z",
+  "updatedAt": "2026-12-19T19:01:30.677Z",
   "sections": [
     {
       "id": "groceries",
@@ -1166,10 +1166,11 @@
     {
       "id": "66bf4726-dd6c-46d7-8dd1-e963840ee34d",
       "text": "Grapes",
-      "done": false,
+      "done": true,
       "sectionId": "target",
       "createdAt": "2026-12-19T14:05:00.699Z",
-      "updatedAt": "2026-12-19T14:05:00.699Z"
+      "updatedAt": "2026-12-19T19:01:29.658Z",
+      "deletedAt": "2026-12-19T19:01:29.658Z"
     },
     {
       "id": "13f579e5-6bc2-47dd-b535-da532a860b1b",
