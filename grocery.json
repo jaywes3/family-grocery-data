@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-19T22:56:02.392Z",
+  "updatedAt": "2026-12-19T23:07:49.191Z",
   "sections": [
     {
       "id": "groceries",
@@ -886,6 +886,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-19T22:56:02.113Z",
       "updatedAt": "2026-12-19T22:56:02.113Z"
+    },
+    {
+      "id": "d613d98b-1eb4-4862-b735-d7fb566ee5da",
+      "text": "Candy canes",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-19T23:07:48.830Z",
+      "updatedAt": "2026-12-19T23:07:48.830Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
