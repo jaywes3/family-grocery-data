@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-19T19:00:32.684Z",
+  "updatedAt": "2026-12-19T19:00:38.444Z",
   "sections": [
     {
       "id": "groceries",
@@ -814,6 +814,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-19T01:19:44.775Z",
       "updatedAt": "2026-12-19T01:19:44.775Z"
+    },
+    {
+      "id": "99b1cf20-bc80-445c-9e9f-acec12001900",
+      "text": "Pancakes",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-19T19:00:38.140Z",
+      "updatedAt": "2026-12-19T19:00:38.140Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
