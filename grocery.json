@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-19T16:29:02.467Z",
+  "updatedAt": "2026-12-19T16:29:04.120Z",
   "sections": [
     {
       "id": "groceries",
@@ -1173,10 +1173,11 @@
     {
       "id": "3a883d92-bbd4-4aa8-bc26-da081f3a7e60",
       "text": "Bandaids",
-      "done": false,
+      "done": true,
       "sectionId": "target",
       "createdAt": "2026-12-19T14:26:42.555Z",
-      "updatedAt": "2026-12-19T14:26:42.555Z"
+      "updatedAt": "2026-12-19T16:29:03.437Z",
+      "deletedAt": "2026-12-19T16:29:03.437Z"
     }
   ]
 }
