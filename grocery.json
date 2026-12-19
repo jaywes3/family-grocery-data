@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-18T16:25:14.692Z",
+  "updatedAt": "2026-12-19T01:19:45.150Z",
   "sections": [
     {
       "id": "groceries",
@@ -804,6 +804,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-17T22:59:02.912Z",
       "updatedAt": "2026-12-17T22:59:02.912Z"
+    },
+    {
+      "id": "fb9b963a-b56f-477d-81cb-54ed20be2a84",
+      "text": "Gingerbread st Julian",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-19T01:19:44.775Z",
+      "updatedAt": "2026-12-19T01:19:44.775Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
