@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-20T15:32:09.278Z",
+  "updatedAt": "2026-12-20T15:32:17.118Z",
   "sections": [
     {
       "id": "groceries",
@@ -761,11 +761,11 @@
     },
     {
       "id": "fb9b963a-b56f-477d-81cb-54ed20be2a84",
-      "text": "Gingerbread st Julian",
+      "text": "St julian wine— gingerbread flavor",
       "done": false,
       "sectionId": "groceries",
       "createdAt": "2026-12-19T01:19:44.775Z",
-      "updatedAt": "2026-12-19T01:19:44.775Z"
+      "updatedAt": "2026-12-20T15:32:16.752Z"
     },
     {
       "id": "99b1cf20-bc80-445c-9e9f-acec12001900",
