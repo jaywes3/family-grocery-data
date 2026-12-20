@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-20T15:44:28.338Z",
+  "updatedAt": "2026-12-20T15:46:48.977Z",
   "sections": [
     {
       "id": "groceries",
@@ -914,10 +914,10 @@
     {
       "id": "6ba98985-db10-4a0a-9a72-f26d09781906",
       "text": "Evaporated milk",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-20T03:17:44.235Z",
-      "updatedAt": "2026-12-20T03:17:44.235Z"
+      "updatedAt": "2026-12-20T15:46:48.613Z"
     },
     {
       "id": "3ea2c97b-2f0c-4d73-8b72-a94b226c599a",
