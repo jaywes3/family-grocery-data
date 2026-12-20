@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-20T14:40:34.743Z",
+  "updatedAt": "2026-12-20T15:32:09.278Z",
   "sections": [
     {
       "id": "groceries",
@@ -926,6 +926,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-20T14:38:29.450Z",
       "updatedAt": "2026-12-20T14:40:34.321Z"
+    },
+    {
+      "id": "6b85c05d-9119-4fc2-a802-182d936d75e2",
+      "text": "Unsalted butter",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-20T15:32:02.881Z",
+      "updatedAt": "2026-12-20T15:32:02.881Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
