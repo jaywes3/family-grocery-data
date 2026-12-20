@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-20T15:32:17.118Z",
+  "updatedAt": "2026-12-20T15:32:41.001Z",
   "sections": [
     {
       "id": "groceries",
@@ -769,11 +769,11 @@
     },
     {
       "id": "99b1cf20-bc80-445c-9e9f-acec12001900",
-      "text": "Pancakes",
+      "text": "Auston pancakes",
       "done": false,
       "sectionId": "groceries",
       "createdAt": "2026-12-19T19:00:38.140Z",
-      "updatedAt": "2026-12-19T19:00:38.140Z"
+      "updatedAt": "2026-12-20T15:32:40.521Z"
     },
     {
       "id": "487d2bb5-7333-4a1f-8d81-6bdf12d4630b",
