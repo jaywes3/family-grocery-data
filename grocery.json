@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-20T15:33:42.729Z",
+  "updatedAt": "2026-12-20T15:33:55.413Z",
   "sections": [
     {
       "id": "groceries",
@@ -873,11 +873,11 @@
     },
     {
       "id": "df5fcfdc-da4b-4d1c-aad8-b483e3e1b33b",
-      "text": "2 cans beef consommé",
+      "text": "2 cans Campbells beef consomme",
       "done": false,
       "sectionId": "groceries",
       "createdAt": "2026-12-19T22:38:57.100Z",
-      "updatedAt": "2026-12-19T22:38:57.100Z"
+      "updatedAt": "2026-12-20T15:33:55.119Z"
     },
     {
       "id": "c46b0b96-54c1-4cbb-bd2f-0d2fa4141459",
