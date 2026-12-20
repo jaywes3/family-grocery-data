@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-20T15:33:55.413Z",
+  "updatedAt": "2026-12-20T15:34:26.080Z",
   "sections": [
     {
       "id": "groceries",
@@ -897,11 +897,11 @@
     },
     {
       "id": "81f474f6-ae6c-4155-b97f-d903fbaca699",
-      "text": "Potatoes",
+      "text": "Bag of potatoes",
       "done": false,
       "sectionId": "groceries",
       "createdAt": "2026-12-20T02:37:51.080Z",
-      "updatedAt": "2026-12-20T02:37:51.080Z"
+      "updatedAt": "2026-12-20T15:34:25.774Z"
     },
     {
       "id": "ca056069-2275-4b34-8b78-1b6b60779524",
