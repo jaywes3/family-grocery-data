@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-20T03:17:44.589Z",
+  "updatedAt": "2026-12-20T14:38:29.819Z",
   "sections": [
     {
       "id": "groceries",
@@ -918,6 +918,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-20T03:17:44.235Z",
       "updatedAt": "2026-12-20T03:17:44.235Z"
+    },
+    {
+      "id": "3ea2c97b-2f0c-4d73-8b72-a94b226c599a",
+      "text": "Chrerios",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-20T14:38:29.450Z",
+      "updatedAt": "2026-12-20T14:38:29.450Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
