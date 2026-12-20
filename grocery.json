@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-20T16:37:09.943Z",
+  "updatedAt": "2026-12-20T16:37:11.304Z",
   "sections": [
     {
       "id": "groceries",
@@ -837,7 +837,8 @@
       "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-19T20:34:38.374Z",
-      "updatedAt": "2026-12-20T16:15:23.914Z"
+      "updatedAt": "2026-12-20T16:37:10.555Z",
+      "deletedAt": "2026-12-20T16:37:10.555Z"
     },
     {
       "id": "a421e8df-31f1-45ec-9cf0-0c09ace84ce4",
