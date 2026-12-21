@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-20T16:37:59.942Z",
+  "updatedAt": "2026-12-21T00:23:47.477Z",
   "sections": [
     {
       "id": "groceries",
@@ -954,6 +954,14 @@
       "createdAt": "2026-12-20T15:32:02.881Z",
       "updatedAt": "2026-12-20T16:37:02.121Z",
       "deletedAt": "2026-12-20T16:37:02.121Z"
+    },
+    {
+      "id": "cf51f6a9-97d8-4840-bfd8-8dfa438f4e19",
+      "text": "Wine for Xmas eve",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-21T00:23:47.177Z",
+      "updatedAt": "2026-12-21T00:23:47.177Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
