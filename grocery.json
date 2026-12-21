@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-21T02:02:10.589Z",
+  "updatedAt": "2026-12-21T02:02:16.317Z",
   "sections": [
     {
       "id": "groceries",
@@ -970,6 +970,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-21T02:02:10.267Z",
       "updatedAt": "2026-12-21T02:02:10.267Z"
+    },
+    {
+      "id": "38aad633-95a3-4215-a847-8cfb8d7989a2",
+      "text": "Breakfast meat",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-21T02:02:15.980Z",
+      "updatedAt": "2026-12-21T02:02:15.980Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
