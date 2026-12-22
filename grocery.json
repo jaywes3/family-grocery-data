@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-22T22:26:50.991Z",
+  "updatedAt": "2026-12-22T22:53:04.345Z",
   "sections": [
     {
       "id": "groceries",
@@ -1032,6 +1032,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-22T22:26:50.676Z",
       "updatedAt": "2026-12-22T22:26:50.676Z"
+    },
+    {
+      "id": "ceb8a9a4-d357-46c1-a843-cc347e3f458a",
+      "text": "Boric acid",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-22T22:53:04.011Z",
+      "updatedAt": "2026-12-22T22:53:04.011Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
