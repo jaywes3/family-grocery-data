@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-22T22:04:45.317Z",
+  "updatedAt": "2026-12-22T22:04:54.546Z",
   "sections": [
     {
       "id": "groceries",
@@ -796,15 +796,6 @@
       "deletedAt": "2026-12-20T16:37:15.137Z"
     },
     {
-      "id": "2405e4e6-c153-4555-a5b2-0a3e10004f34",
-      "text": "Green beans",
-      "done": true,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-19T19:01:59.572Z",
-      "updatedAt": "2026-12-20T16:37:14.439Z",
-      "deletedAt": "2026-12-20T16:37:14.439Z"
-    },
-    {
       "id": "eeb61dc2-b779-4b9f-81f2-d3c1976c2cb4",
       "text": "Chicken",
       "done": true,
@@ -1016,6 +1007,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-22T22:04:44.676Z",
       "updatedAt": "2026-12-22T22:04:44.676Z"
+    },
+    {
+      "id": "f7e261ad-ac65-48f1-9e2b-9b3590a73b7f",
+      "text": "Green beans",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-22T22:04:54.165Z",
+      "updatedAt": "2026-12-22T22:04:54.165Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
