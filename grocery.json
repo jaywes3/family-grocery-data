@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-21T02:02:27.271Z",
+  "updatedAt": "2026-12-22T13:23:47.802Z",
   "sections": [
     {
       "id": "groceries",
@@ -967,10 +967,10 @@
     {
       "id": "a189a235-4ce9-4ad7-aa2a-df43284941ec",
       "text": "Cinnamon rolls",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-21T02:02:10.267Z",
-      "updatedAt": "2026-12-21T02:02:10.267Z"
+      "updatedAt": "2026-12-22T13:23:47.160Z"
     },
     {
       "id": "38aad633-95a3-4215-a847-8cfb8d7989a2",
