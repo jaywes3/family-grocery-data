@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-22T22:22:53.031Z",
+  "updatedAt": "2026-12-22T22:23:27.819Z",
   "sections": [
     {
       "id": "groceries",
@@ -978,10 +978,11 @@
     {
       "id": "dd000b58-af0c-4db3-9e8f-1839d04cc430",
       "text": "Wrapping paper for Santa",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-22T14:52:41.045Z",
-      "updatedAt": "2026-12-22T14:52:41.045Z"
+      "updatedAt": "2026-12-22T22:23:27.486Z",
+      "deletedAt": "2026-12-22T22:23:27.485Z"
     },
     {
       "id": "7666fa24-2392-439d-a196-aafc89fe6786",
