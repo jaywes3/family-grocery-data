@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-22T14:52:41.375Z",
+  "updatedAt": "2026-12-22T22:04:33.029Z",
   "sections": [
     {
       "id": "groceries",
@@ -1000,6 +1000,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-22T14:52:41.045Z",
       "updatedAt": "2026-12-22T14:52:41.045Z"
+    },
+    {
+      "id": "7666fa24-2392-439d-a196-aafc89fe6786",
+      "text": "Potatoes",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-22T22:04:32.645Z",
+      "updatedAt": "2026-12-22T22:04:32.645Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
