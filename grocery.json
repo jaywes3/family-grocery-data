@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-22T22:05:06.103Z",
+  "updatedAt": "2026-12-22T22:20:52.947Z",
   "sections": [
     {
       "id": "groceries",
@@ -670,15 +670,6 @@
       "deletedAt": "2026-12-05T16:06:37.671Z"
     },
     {
-      "id": "db2bd4ba-db74-4a4f-a59c-5a045bdf1927",
-      "text": "Strawberries",
-      "done": true,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-05T15:33:38.635Z",
-      "updatedAt": "2026-12-06T15:18:51.413Z",
-      "deletedAt": "2026-12-06T15:18:51.413Z"
-    },
-    {
       "id": "8a4ae6ba-f0da-4f39-8602-45cb4fbb965d",
       "text": "Chicken nuggets",
       "done": true,
@@ -1023,6 +1014,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-22T22:05:05.663Z",
       "updatedAt": "2026-12-22T22:05:05.663Z"
+    },
+    {
+      "id": "7bd3364f-e992-40a4-b6fd-8b57f4bae4cd",
+      "text": "Strawberries",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-22T22:20:52.644Z",
+      "updatedAt": "2026-12-22T22:20:52.644Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
