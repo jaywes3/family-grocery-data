@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-23T16:25:35.891Z",
+  "updatedAt": "2026-12-23T16:25:42.016Z",
   "sections": [
     {
       "id": "groceries",
@@ -1076,6 +1076,14 @@
       "createdAt": "2026-12-23T14:25:07.956Z",
       "updatedAt": "2026-12-23T14:31:34.591Z",
       "deletedAt": "2026-12-23T14:31:34.591Z"
+    },
+    {
+      "id": "8e226f99-5c46-4147-96e5-927b1cb779f0",
+      "text": "Candy for dad",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-23T16:25:41.769Z",
+      "updatedAt": "2026-12-23T16:25:41.769Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
