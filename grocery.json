@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-23T14:36:38.788Z",
+  "updatedAt": "2026-12-23T14:36:40.732Z",
   "sections": [
     {
       "id": "groceries",
@@ -172,13 +172,14 @@
     {
       "id": "7c9ac07a-a247-4632-bfa1-56d19cafccc5",
       "text": "Green beans",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-22T22:24:09.850Z",
-      "updatedAt": "2026-12-22T22:24:09.850Z",
+      "updatedAt": "2026-12-23T14:36:38.727Z",
       "sortOrder": 6,
       "sortUpdatedAt": "2026-12-23T12:45:34.253Z",
-      "sortRevision": "99cd9e0c-ddfb-4457-a0c6-5bd5e4b283fa"
+      "sortRevision": "99cd9e0c-ddfb-4457-a0c6-5bd5e4b283fa",
+      "deletedAt": "2026-12-23T14:36:38.727Z"
     },
     {
       "id": "980794e1-7636-4324-902a-ba28d838d042",
