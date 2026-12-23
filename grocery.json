@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-23T12:45:26.200Z",
+  "updatedAt": "2026-12-23T12:45:29.886Z",
   "sections": [
     {
       "id": "groceries",
@@ -60,8 +60,8 @@
       "createdAt": "2026-12-22T22:53:04.011Z",
       "updatedAt": "2026-12-22T22:53:04.011Z",
       "sortOrder": 0,
-      "sortUpdatedAt": "2026-12-23T12:45:25.768Z",
-      "sortRevision": "16a7c560-a0b9-467a-a9f9-a7acf9f53fc9"
+      "sortUpdatedAt": "2026-12-23T12:45:29.552Z",
+      "sortRevision": "3db3b22e-9577-4451-a4ef-05878648e2e7"
     },
     {
       "id": "792bce72-1808-4ae0-b84f-43ea18e7f569",
@@ -83,8 +83,8 @@
       "createdAt": "2026-12-23T12:45:06.803Z",
       "updatedAt": "2026-12-23T12:45:06.803Z",
       "sortOrder": 1,
-      "sortUpdatedAt": "2026-12-23T12:45:25.768Z",
-      "sortRevision": "16a7c560-a0b9-467a-a9f9-a7acf9f53fc9"
+      "sortUpdatedAt": "2026-12-23T12:45:29.552Z",
+      "sortRevision": "3db3b22e-9577-4451-a4ef-05878648e2e7"
     },
     {
       "id": "81cc6fe5-cf5b-4d9d-8a09-8565c6bbbf9e",
@@ -106,8 +106,8 @@
       "createdAt": "2026-12-12T22:22:40.564Z",
       "updatedAt": "2026-12-12T22:22:40.564Z",
       "sortOrder": 2,
-      "sortUpdatedAt": "2026-12-23T12:45:25.768Z",
-      "sortRevision": "16a7c560-a0b9-467a-a9f9-a7acf9f53fc9"
+      "sortUpdatedAt": "2026-12-23T12:45:29.552Z",
+      "sortRevision": "3db3b22e-9577-4451-a4ef-05878648e2e7"
     },
     {
       "id": "75ddfcfd-03b5-40c5-8dfd-08716d578d3a",
@@ -117,8 +117,8 @@
       "createdAt": "2026-12-22T22:05:05.663Z",
       "updatedAt": "2026-12-22T22:05:05.663Z",
       "sortOrder": 3,
-      "sortUpdatedAt": "2026-12-23T12:45:25.768Z",
-      "sortRevision": "16a7c560-a0b9-467a-a9f9-a7acf9f53fc9"
+      "sortUpdatedAt": "2026-12-23T12:45:29.552Z",
+      "sortRevision": "3db3b22e-9577-4451-a4ef-05878648e2e7"
     },
     {
       "id": "867938de-5681-4f34-ab22-5c4468e0ec82",
@@ -133,26 +133,26 @@
       "deletedAt": "2026-12-13T20:24:32.452Z"
     },
     {
+      "id": "8d81e329-5e28-4133-a459-02567b7048bf",
+      "text": "Pint Hagen daz vanilla ice cream",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-22T22:26:50.676Z",
+      "updatedAt": "2026-12-22T22:26:50.676Z",
+      "sortOrder": 4,
+      "sortUpdatedAt": "2026-12-23T12:45:29.552Z",
+      "sortRevision": "3db3b22e-9577-4451-a4ef-05878648e2e7"
+    },
+    {
       "id": "7bd3364f-e992-40a4-b6fd-8b57f4bae4cd",
       "text": "Strawberries",
       "done": false,
       "sectionId": "groceries",
       "createdAt": "2026-12-22T22:20:52.644Z",
       "updatedAt": "2026-12-22T22:20:52.644Z",
-      "sortOrder": 4,
-      "sortUpdatedAt": "2026-12-23T12:45:25.768Z",
-      "sortRevision": "16a7c560-a0b9-467a-a9f9-a7acf9f53fc9"
-    },
-    {
-      "id": "7c9ac07a-a247-4632-bfa1-56d19cafccc5",
-      "text": "Green beans",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-22T22:24:09.850Z",
-      "updatedAt": "2026-12-22T22:24:09.850Z",
       "sortOrder": 5,
-      "sortUpdatedAt": "2026-12-23T12:45:25.768Z",
-      "sortRevision": "16a7c560-a0b9-467a-a9f9-a7acf9f53fc9"
+      "sortUpdatedAt": "2026-12-23T12:45:29.552Z",
+      "sortRevision": "3db3b22e-9577-4451-a4ef-05878648e2e7"
     },
     {
       "id": "5e8906b9-f8fe-4032-bda6-96a8c1dd262e",
@@ -167,15 +167,15 @@
       "deletedAt": "2026-12-13T20:10:54.763Z"
     },
     {
-      "id": "8d81e329-5e28-4133-a459-02567b7048bf",
-      "text": "Pint Hagen daz vanilla ice cream",
+      "id": "7c9ac07a-a247-4632-bfa1-56d19cafccc5",
+      "text": "Green beans",
       "done": false,
       "sectionId": "groceries",
-      "createdAt": "2026-12-22T22:26:50.676Z",
-      "updatedAt": "2026-12-22T22:26:50.676Z",
+      "createdAt": "2026-12-22T22:24:09.850Z",
+      "updatedAt": "2026-12-22T22:24:09.850Z",
       "sortOrder": 6,
-      "sortUpdatedAt": "2026-12-23T12:45:25.768Z",
-      "sortRevision": "16a7c560-a0b9-467a-a9f9-a7acf9f53fc9"
+      "sortUpdatedAt": "2026-12-23T12:45:29.552Z",
+      "sortRevision": "3db3b22e-9577-4451-a4ef-05878648e2e7"
     },
     {
       "id": "980794e1-7636-4324-902a-ba28d838d042",
@@ -197,8 +197,8 @@
       "createdAt": "2026-12-22T22:04:44.676Z",
       "updatedAt": "2026-12-22T22:04:44.676Z",
       "sortOrder": 7,
-      "sortUpdatedAt": "2026-12-23T12:45:25.768Z",
-      "sortRevision": "16a7c560-a0b9-467a-a9f9-a7acf9f53fc9"
+      "sortUpdatedAt": "2026-12-23T12:45:29.552Z",
+      "sortRevision": "3db3b22e-9577-4451-a4ef-05878648e2e7"
     },
     {
       "id": "47302c85-641a-475d-874e-8443c4c3441d",
