@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-23T16:35:57.901Z",
+  "updatedAt": "2026-12-23T16:36:15.878Z",
   "sections": [
     {
       "id": "groceries",
@@ -1099,6 +1099,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-23T16:35:57.631Z",
       "updatedAt": "2026-12-23T16:35:57.631Z"
+    },
+    {
+      "id": "28a23a99-bdf1-4695-a3e4-d8dee887691e",
+      "text": "Disposable pan for potatoes",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-23T16:36:15.466Z",
+      "updatedAt": "2026-12-23T16:36:15.466Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
