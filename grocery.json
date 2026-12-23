@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-23T16:33:51.192Z",
+  "updatedAt": "2026-12-23T16:35:57.901Z",
   "sections": [
     {
       "id": "groceries",
@@ -408,15 +408,6 @@
       "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-11-20T23:44:08.220Z",
-      "updatedAt": "2026-11-21T20:03:29.248Z",
-      "deletedAt": "2026-11-21T20:03:29.248Z"
-    },
-    {
-      "id": "323d5a4c-66c9-4663-adc5-490000cbda27",
-      "text": "Salted butter",
-      "done": true,
-      "sectionId": "groceries",
-      "createdAt": "2026-11-20T23:44:16.223Z",
       "updatedAt": "2026-11-21T20:03:29.248Z",
       "deletedAt": "2026-11-21T20:03:29.248Z"
     },
@@ -1100,6 +1091,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-23T16:33:50.894Z",
       "updatedAt": "2026-12-23T16:33:50.894Z"
+    },
+    {
+      "id": "d223ff1e-e0cc-4039-85c8-e12720b4a54f",
+      "text": "Salted butter",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-23T16:35:57.631Z",
+      "updatedAt": "2026-12-23T16:35:57.631Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
