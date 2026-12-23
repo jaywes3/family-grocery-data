@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-23T16:25:42.016Z",
+  "updatedAt": "2026-12-23T16:25:53.362Z",
   "sections": [
     {
       "id": "groceries",
@@ -1084,6 +1084,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-23T16:25:41.769Z",
       "updatedAt": "2026-12-23T16:25:41.769Z"
+    },
+    {
+      "id": "ce0bef59-72d4-44d7-92ab-cd4ea5996c5b",
+      "text": "Crab rangoons",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-23T16:25:53.035Z",
+      "updatedAt": "2026-12-23T16:25:53.035Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
