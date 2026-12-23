@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-22T23:00:36.565Z",
+  "updatedAt": "2026-12-23T12:45:07.089Z",
   "sections": [
     {
       "id": "groceries",
@@ -1040,6 +1040,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-22T22:53:04.011Z",
       "updatedAt": "2026-12-22T22:53:04.011Z"
+    },
+    {
+      "id": "a4999768-3005-4f87-b62a-7601dfa87b4e",
+      "text": "Heavy cream",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-23T12:45:06.803Z",
+      "updatedAt": "2026-12-23T12:45:06.803Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
