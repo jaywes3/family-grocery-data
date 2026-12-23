@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-23T14:37:32.551Z",
+  "updatedAt": "2026-12-23T14:37:56.084Z",
   "sections": [
     {
       "id": "groceries",
@@ -197,13 +197,14 @@
     {
       "id": "32621dd8-620e-4327-a29e-fe6116cb93c0",
       "text": "Garlic herb cheese wheel",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-22T22:04:44.676Z",
-      "updatedAt": "2026-12-22T22:04:44.676Z",
+      "updatedAt": "2026-12-23T14:37:55.669Z",
       "sortOrder": 7,
       "sortUpdatedAt": "2026-12-23T12:45:34.253Z",
-      "sortRevision": "99cd9e0c-ddfb-4457-a0c6-5bd5e4b283fa"
+      "sortRevision": "99cd9e0c-ddfb-4457-a0c6-5bd5e4b283fa",
+      "deletedAt": "2026-12-23T14:37:55.669Z"
     },
     {
       "id": "47302c85-641a-475d-874e-8443c4c3441d",
