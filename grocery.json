@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-23T12:45:07.089Z",
+  "updatedAt": "2026-12-23T12:45:17.199Z",
   "sections": [
     {
       "id": "groceries",
@@ -53,6 +53,17 @@
       "deletedAt": "2026-12-13T20:04:54.884Z"
     },
     {
+      "id": "ceb8a9a4-d357-46c1-a843-cc347e3f458a",
+      "text": "Boric acid",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-22T22:53:04.011Z",
+      "updatedAt": "2026-12-22T22:53:04.011Z",
+      "sortOrder": 0,
+      "sortUpdatedAt": "2026-12-23T12:45:16.818Z",
+      "sortRevision": "327388e5-2aa6-4010-b61e-0b7e42140c18"
+    },
+    {
       "id": "792bce72-1808-4ae0-b84f-43ea18e7f569",
       "text": "Drain deodorizer",
       "done": true,
@@ -63,6 +74,17 @@
       "sortUpdatedAt": "2026-12-13T02:36:20.465Z",
       "sortRevision": "daf77e68-2b0f-41ea-9c82-15736d081367",
       "deletedAt": "2026-12-13T20:04:57.429Z"
+    },
+    {
+      "id": "806555b2-cd70-4f99-a215-11bc1f7a7fb5",
+      "text": "Avocado oil",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-12T22:22:40.564Z",
+      "updatedAt": "2026-12-12T22:22:40.564Z",
+      "sortOrder": 1,
+      "sortUpdatedAt": "2026-12-23T12:45:16.818Z",
+      "sortRevision": "327388e5-2aa6-4010-b61e-0b7e42140c18"
     },
     {
       "id": "81cc6fe5-cf5b-4d9d-8a09-8565c6bbbf9e",
@@ -77,15 +99,26 @@
       "deletedAt": "2026-12-13T20:24:31.285Z"
     },
     {
-      "id": "806555b2-cd70-4f99-a215-11bc1f7a7fb5",
-      "text": "Avocado oil",
+      "id": "32621dd8-620e-4327-a29e-fe6116cb93c0",
+      "text": "Garlic herb cheese wheel",
       "done": false,
       "sectionId": "groceries",
-      "createdAt": "2026-12-12T22:22:40.564Z",
-      "updatedAt": "2026-12-12T22:22:40.564Z",
+      "createdAt": "2026-12-22T22:04:44.676Z",
+      "updatedAt": "2026-12-22T22:04:44.676Z",
+      "sortOrder": 2,
+      "sortUpdatedAt": "2026-12-23T12:45:16.818Z",
+      "sortRevision": "327388e5-2aa6-4010-b61e-0b7e42140c18"
+    },
+    {
+      "id": "75ddfcfd-03b5-40c5-8dfd-08716d578d3a",
+      "text": "Ham",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-22T22:05:05.663Z",
+      "updatedAt": "2026-12-22T22:05:05.663Z",
       "sortOrder": 3,
-      "sortUpdatedAt": "2026-12-13T02:36:20.465Z",
-      "sortRevision": "daf77e68-2b0f-41ea-9c82-15736d081367"
+      "sortUpdatedAt": "2026-12-23T12:45:16.818Z",
+      "sortRevision": "327388e5-2aa6-4010-b61e-0b7e42140c18"
     },
     {
       "id": "867938de-5681-4f34-ab22-5c4468e0ec82",
@@ -100,6 +133,28 @@
       "deletedAt": "2026-12-13T20:24:32.452Z"
     },
     {
+      "id": "7bd3364f-e992-40a4-b6fd-8b57f4bae4cd",
+      "text": "Strawberries",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-22T22:20:52.644Z",
+      "updatedAt": "2026-12-22T22:20:52.644Z",
+      "sortOrder": 4,
+      "sortUpdatedAt": "2026-12-23T12:45:16.818Z",
+      "sortRevision": "327388e5-2aa6-4010-b61e-0b7e42140c18"
+    },
+    {
+      "id": "7c9ac07a-a247-4632-bfa1-56d19cafccc5",
+      "text": "Green beans",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-22T22:24:09.850Z",
+      "updatedAt": "2026-12-22T22:24:09.850Z",
+      "sortOrder": 5,
+      "sortUpdatedAt": "2026-12-23T12:45:16.818Z",
+      "sortRevision": "327388e5-2aa6-4010-b61e-0b7e42140c18"
+    },
+    {
       "id": "5e8906b9-f8fe-4032-bda6-96a8c1dd262e",
       "text": "Egg noodles",
       "done": true,
@@ -112,6 +167,17 @@
       "deletedAt": "2026-12-13T20:10:54.763Z"
     },
     {
+      "id": "8d81e329-5e28-4133-a459-02567b7048bf",
+      "text": "Pint Hagen daz vanilla ice cream",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-22T22:26:50.676Z",
+      "updatedAt": "2026-12-22T22:26:50.676Z",
+      "sortOrder": 6,
+      "sortUpdatedAt": "2026-12-23T12:45:16.818Z",
+      "sortRevision": "327388e5-2aa6-4010-b61e-0b7e42140c18"
+    },
+    {
       "id": "980794e1-7636-4324-902a-ba28d838d042",
       "text": "Tortillas",
       "done": true,
@@ -122,6 +188,17 @@
       "sortUpdatedAt": "2026-12-13T02:36:20.465Z",
       "sortRevision": "daf77e68-2b0f-41ea-9c82-15736d081367",
       "deletedAt": "2026-12-13T20:08:16.353Z"
+    },
+    {
+      "id": "a4999768-3005-4f87-b62a-7601dfa87b4e",
+      "text": "Heavy cream",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-23T12:45:06.803Z",
+      "updatedAt": "2026-12-23T12:45:06.803Z",
+      "sortOrder": 7,
+      "sortUpdatedAt": "2026-12-23T12:45:16.818Z",
+      "sortRevision": "327388e5-2aa6-4010-b61e-0b7e42140c18"
     },
     {
       "id": "47302c85-641a-475d-874e-8443c4c3441d",
@@ -992,62 +1069,6 @@
       "createdAt": "2026-12-22T22:04:32.645Z",
       "updatedAt": "2026-12-22T22:23:33.883Z",
       "deletedAt": "2026-12-22T22:23:33.883Z"
-    },
-    {
-      "id": "32621dd8-620e-4327-a29e-fe6116cb93c0",
-      "text": "Garlic herb cheese wheel",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-22T22:04:44.676Z",
-      "updatedAt": "2026-12-22T22:04:44.676Z"
-    },
-    {
-      "id": "75ddfcfd-03b5-40c5-8dfd-08716d578d3a",
-      "text": "Ham",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-22T22:05:05.663Z",
-      "updatedAt": "2026-12-22T22:05:05.663Z"
-    },
-    {
-      "id": "7bd3364f-e992-40a4-b6fd-8b57f4bae4cd",
-      "text": "Strawberries",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-22T22:20:52.644Z",
-      "updatedAt": "2026-12-22T22:20:52.644Z"
-    },
-    {
-      "id": "7c9ac07a-a247-4632-bfa1-56d19cafccc5",
-      "text": "Green beans",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-22T22:24:09.850Z",
-      "updatedAt": "2026-12-22T22:24:09.850Z"
-    },
-    {
-      "id": "8d81e329-5e28-4133-a459-02567b7048bf",
-      "text": "Pint Hagen daz vanilla ice cream",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-22T22:26:50.676Z",
-      "updatedAt": "2026-12-22T22:26:50.676Z"
-    },
-    {
-      "id": "ceb8a9a4-d357-46c1-a843-cc347e3f458a",
-      "text": "Boric acid",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-22T22:53:04.011Z",
-      "updatedAt": "2026-12-22T22:53:04.011Z"
-    },
-    {
-      "id": "a4999768-3005-4f87-b62a-7601dfa87b4e",
-      "text": "Heavy cream",
-      "done": false,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-23T12:45:06.803Z",
-      "updatedAt": "2026-12-23T12:45:06.803Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
