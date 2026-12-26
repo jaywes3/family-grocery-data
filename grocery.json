@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-26T15:54:28.620Z",
+  "updatedAt": "2026-12-26T15:54:33.235Z",
   "sections": [
     {
       "id": "groceries",
@@ -643,15 +643,6 @@
       "deletedAt": "2026-12-05T16:06:34.757Z"
     },
     {
-      "id": "553273d2-0930-481f-94f0-f3255059e7ed",
-      "text": "Pinot grigio",
-      "done": true,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-03T20:19:47.640Z",
-      "updatedAt": "2026-12-03T20:49:25.266Z",
-      "deletedAt": "2026-12-03T20:49:25.266Z"
-    },
-    {
       "id": "b319e77c-d04d-4ac5-a7d6-d706d5bd4e0d",
       "text": "2 cans 10.5iz beef consommé",
       "done": true,
@@ -1139,6 +1130,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-26T15:54:28.254Z",
       "updatedAt": "2026-12-26T15:54:28.254Z"
+    },
+    {
+      "id": "4768312c-6dbc-4f3a-8ccb-38471b209242",
+      "text": "Pinot grigio",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-26T15:54:32.954Z",
+      "updatedAt": "2026-12-26T15:54:32.954Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
