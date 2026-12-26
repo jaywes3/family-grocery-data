@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-23T17:16:46.243Z",
+  "updatedAt": "2026-12-26T15:07:39.658Z",
   "sections": [
     {
       "id": "groceries",
@@ -1486,6 +1486,14 @@
       "sectionId": "target",
       "createdAt": "2026-12-22T23:00:36.241Z",
       "updatedAt": "2026-12-22T23:00:36.241Z"
+    },
+    {
+      "id": "878a27b1-8aeb-40f9-b5fd-6506252d1fee",
+      "text": "Blood orange pop",
+      "done": false,
+      "sectionId": "target",
+      "createdAt": "2026-12-26T15:07:39.355Z",
+      "updatedAt": "2026-12-26T15:07:39.355Z"
     }
   ]
 }
