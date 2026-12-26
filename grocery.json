@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-26T15:52:52.366Z",
+  "updatedAt": "2026-12-26T15:52:57.691Z",
   "sections": [
     {
       "id": "groceries",
@@ -1135,6 +1135,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-26T15:52:52.016Z",
       "updatedAt": "2026-12-26T15:52:52.016Z"
+    },
+    {
+      "id": "d90fc42c-965e-4e45-a272-ea91225c29a5",
+      "text": "Parmesan cheese",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-26T15:52:57.351Z",
+      "updatedAt": "2026-12-26T15:52:57.351Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
