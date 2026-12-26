@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-26T20:51:05.251Z",
+  "updatedAt": "2026-12-26T20:51:48.677Z",
   "sections": [
     {
       "id": "groceries",
@@ -1141,6 +1141,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-26T15:54:32.954Z",
       "updatedAt": "2026-12-26T15:54:32.954Z"
+    },
+    {
+      "id": "af912f1b-698c-4b89-86c9-3e72705fb48d",
+      "text": "Oranges",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-26T20:51:48.290Z",
+      "updatedAt": "2026-12-26T20:51:48.290Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
