@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-26T15:52:57.691Z",
+  "updatedAt": "2026-12-26T15:53:05.739Z",
   "sections": [
     {
       "id": "groceries",
@@ -98,18 +98,6 @@
       "sortUpdatedAt": "2026-12-13T02:36:20.465Z",
       "sortRevision": "daf77e68-2b0f-41ea-9c82-15736d081367",
       "deletedAt": "2026-12-13T20:24:31.285Z"
-    },
-    {
-      "id": "a4999768-3005-4f87-b62a-7601dfa87b4e",
-      "text": "Heavy cream",
-      "done": true,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-23T12:45:06.803Z",
-      "updatedAt": "2026-12-23T14:31:32.429Z",
-      "sortOrder": 2,
-      "sortUpdatedAt": "2026-12-23T12:45:34.253Z",
-      "sortRevision": "99cd9e0c-ddfb-4457-a0c6-5bd5e4b283fa",
-      "deletedAt": "2026-12-23T14:31:32.429Z"
     },
     {
       "id": "75ddfcfd-03b5-40c5-8dfd-08716d578d3a",
@@ -1130,11 +1118,11 @@
     },
     {
       "id": "81f461d5-ca2c-4b64-ac7f-03e731964681",
-      "text": "Heavy crwam",
+      "text": "Heavy cream",
       "done": false,
       "sectionId": "groceries",
       "createdAt": "2026-12-26T15:52:52.016Z",
-      "updatedAt": "2026-12-26T15:52:52.016Z"
+      "updatedAt": "2026-12-26T15:53:05.431Z"
     },
     {
       "id": "d90fc42c-965e-4e45-a272-ea91225c29a5",
