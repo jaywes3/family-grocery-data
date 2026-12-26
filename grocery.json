@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-26T20:57:20.697Z",
+  "updatedAt": "2026-12-26T20:57:22.841Z",
   "sections": [
     {
       "id": "groceries",
@@ -1095,18 +1095,20 @@
     {
       "id": "8df6e5a2-38ad-4c4a-9eb4-3cf1fc0ac0f8",
       "text": "Bananas",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-26T15:08:09.718Z",
-      "updatedAt": "2026-12-26T15:08:09.718Z"
+      "updatedAt": "2026-12-26T20:57:21.098Z",
+      "deletedAt": "2026-12-26T20:57:21.098Z"
     },
     {
       "id": "76bed3f0-9f7b-4a4a-830e-5ac8d25cf8f4",
       "text": "Sausage",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-26T15:52:43.170Z",
-      "updatedAt": "2026-12-26T15:52:43.170Z"
+      "updatedAt": "2026-12-26T20:57:21.911Z",
+      "deletedAt": "2026-12-26T20:57:21.911Z"
     },
     {
       "id": "81f461d5-ca2c-4b64-ac7f-03e731964681",
