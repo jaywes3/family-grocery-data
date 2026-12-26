@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-26T15:54:33.235Z",
+  "updatedAt": "2026-12-26T20:50:58.012Z",
   "sections": [
     {
       "id": "groceries",
@@ -1126,10 +1126,10 @@
     {
       "id": "368a0e3a-c5e2-4986-a168-df72b13b987a",
       "text": "Pizza",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-26T15:54:28.254Z",
-      "updatedAt": "2026-12-26T15:54:28.254Z"
+      "updatedAt": "2026-12-26T20:50:57.611Z"
     },
     {
       "id": "4768312c-6dbc-4f3a-8ccb-38471b209242",
