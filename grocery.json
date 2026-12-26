@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-26T15:07:53.169Z",
+  "updatedAt": "2026-12-26T15:08:06.508Z",
   "sections": [
     {
       "id": "groceries",
@@ -1110,6 +1110,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-23T16:36:15.466Z",
       "updatedAt": "2026-12-23T16:36:15.466Z"
+    },
+    {
+      "id": "f23ac5aa-ecce-4960-b6cc-d9b5b6305de1",
+      "text": "Choc oat bars",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-26T15:08:06.074Z",
+      "updatedAt": "2026-12-26T15:08:06.074Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
