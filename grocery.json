@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-26T20:51:48.677Z",
+  "updatedAt": "2026-12-26T20:51:51.231Z",
   "sections": [
     {
       "id": "groceries",
@@ -1137,10 +1137,11 @@
     {
       "id": "4768312c-6dbc-4f3a-8ccb-38471b209242",
       "text": "Pinot grigio",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2026-12-26T15:54:32.954Z",
-      "updatedAt": "2026-12-26T15:54:32.954Z"
+      "updatedAt": "2026-12-26T20:51:50.847Z",
+      "deletedAt": "2026-12-26T20:51:50.847Z"
     },
     {
       "id": "af912f1b-698c-4b89-86c9-3e72705fb48d",
