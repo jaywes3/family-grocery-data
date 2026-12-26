@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-26T15:52:43.489Z",
+  "updatedAt": "2026-12-26T15:52:52.366Z",
   "sections": [
     {
       "id": "groceries",
@@ -1127,6 +1127,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-26T15:52:43.170Z",
       "updatedAt": "2026-12-26T15:52:43.170Z"
+    },
+    {
+      "id": "81f461d5-ca2c-4b64-ac7f-03e731964681",
+      "text": "Heavy crwam",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-26T15:52:52.016Z",
+      "updatedAt": "2026-12-26T15:52:52.016Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
