@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-28T16:31:08.438Z",
+  "updatedAt": "2026-12-28T16:31:23.607Z",
   "sections": [
     {
       "id": "groceries",
@@ -1259,6 +1259,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-28T16:31:08.071Z",
       "updatedAt": "2026-12-28T16:31:08.071Z"
+    },
+    {
+      "id": "b6b80709-9420-4c5e-a7b5-37604bb96add",
+      "text": "Melting chicolate",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-28T16:31:23.279Z",
+      "updatedAt": "2026-12-28T16:31:23.279Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
