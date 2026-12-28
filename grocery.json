@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-28T02:06:10.696Z",
+  "updatedAt": "2026-12-28T02:06:26.137Z",
   "sections": [
     {
       "id": "groceries",
@@ -1179,6 +1179,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-28T02:06:10.303Z",
       "updatedAt": "2026-12-28T02:06:10.303Z"
+    },
+    {
+      "id": "400f7d8a-866a-41ae-9971-f9407b578c5d",
+      "text": "Fries with the good seasoning (2 bags)",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-28T02:06:25.752Z",
+      "updatedAt": "2026-12-28T02:06:25.752Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
