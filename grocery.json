@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-28T16:31:02.200Z",
+  "updatedAt": "2026-12-28T16:31:08.438Z",
   "sections": [
     {
       "id": "groceries",
@@ -1251,6 +1251,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-28T16:31:01.904Z",
       "updatedAt": "2026-12-28T16:31:01.904Z"
+    },
+    {
+      "id": "e3fa3bec-03a4-434d-91cc-1aa4e693dc24",
+      "text": "Biscoff cookie butter",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-28T16:31:08.071Z",
+      "updatedAt": "2026-12-28T16:31:08.071Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
