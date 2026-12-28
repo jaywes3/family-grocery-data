@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-28T02:07:05.847Z",
+  "updatedAt": "2026-12-28T02:07:23.370Z",
   "sections": [
     {
       "id": "groceries",
@@ -1211,6 +1211,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-28T02:07:05.548Z",
       "updatedAt": "2026-12-28T02:07:05.548Z"
+    },
+    {
+      "id": "a1282556-bf01-45fc-ae71-0ec820ad9c92",
+      "text": "Chips (any flavor you want)",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-28T02:07:23.035Z",
+      "updatedAt": "2026-12-28T02:07:23.035Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
