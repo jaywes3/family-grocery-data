@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-28T16:30:40.034Z",
+  "updatedAt": "2026-12-28T16:31:02.200Z",
   "sections": [
     {
       "id": "groceries",
@@ -1243,6 +1243,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-28T16:30:39.652Z",
       "updatedAt": "2026-12-28T16:30:39.652Z"
+    },
+    {
+      "id": "afa6a307-5932-4c0b-9ae0-45abc7602e51",
+      "text": "Cream cheese",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-28T16:31:01.904Z",
+      "updatedAt": "2026-12-28T16:31:01.904Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
