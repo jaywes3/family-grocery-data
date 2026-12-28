@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-28T02:05:49.395Z",
+  "updatedAt": "2026-12-28T02:06:10.696Z",
   "sections": [
     {
       "id": "groceries",
@@ -1171,6 +1171,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-28T02:05:48.952Z",
       "updatedAt": "2026-12-28T02:05:48.952Z"
+    },
+    {
+      "id": "7b12b62f-cf5b-40e1-ae9d-47fde11b89c7",
+      "text": "Deli cheddar cheese",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-28T02:06:10.303Z",
+      "updatedAt": "2026-12-28T02:06:10.303Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
