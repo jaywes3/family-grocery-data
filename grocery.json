@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-28T02:06:57.735Z",
+  "updatedAt": "2026-12-28T02:07:05.847Z",
   "sections": [
     {
       "id": "groceries",
@@ -1203,6 +1203,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-28T02:06:57.485Z",
       "updatedAt": "2026-12-28T02:06:57.485Z"
+    },
+    {
+      "id": "dc5495af-d76b-461d-b500-96bf1de44f9d",
+      "text": "Green leaf lettuce",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-28T02:07:05.548Z",
+      "updatedAt": "2026-12-28T02:07:05.548Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
