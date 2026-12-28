@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-28T02:13:45.223Z",
+  "updatedAt": "2026-12-28T02:19:42.601Z",
   "sections": [
     {
       "id": "groceries",
@@ -1227,6 +1227,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-28T02:13:44.841Z",
       "updatedAt": "2026-12-28T02:13:44.841Z"
+    },
+    {
+      "id": "0c0421d1-7b49-4b4a-832b-1f66d7d3a635",
+      "text": "Family size chicken breast",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-28T02:19:42.183Z",
+      "updatedAt": "2026-12-28T02:19:42.183Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
