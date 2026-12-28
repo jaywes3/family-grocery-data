@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-28T02:06:49.373Z",
+  "updatedAt": "2026-12-28T02:06:57.735Z",
   "sections": [
     {
       "id": "groceries",
@@ -1195,6 +1195,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-28T02:06:49.043Z",
       "updatedAt": "2026-12-28T02:06:49.043Z"
+    },
+    {
+      "id": "51c2cb94-923e-482f-948d-19e07b0354ee",
+      "text": "Onion",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-28T02:06:57.485Z",
+      "updatedAt": "2026-12-28T02:06:57.485Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
