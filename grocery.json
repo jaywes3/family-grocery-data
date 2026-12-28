@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-28T16:31:23.607Z",
+  "updatedAt": "2026-12-28T20:58:46.139Z",
   "sections": [
     {
       "id": "groceries",
@@ -1659,6 +1659,14 @@
       "sectionId": "target",
       "createdAt": "2026-12-26T15:07:44.794Z",
       "updatedAt": "2026-12-26T15:07:51.687Z"
+    },
+    {
+      "id": "3735f38c-e828-42ce-8894-cdf87d2940cb",
+      "text": "Air fryer chicken",
+      "done": false,
+      "sectionId": "target",
+      "createdAt": "2026-12-28T20:58:45.747Z",
+      "updatedAt": "2026-12-28T20:58:45.747Z"
     }
   ]
 }
