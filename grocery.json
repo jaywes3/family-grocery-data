@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-28T02:06:26.137Z",
+  "updatedAt": "2026-12-28T02:06:49.373Z",
   "sections": [
     {
       "id": "groceries",
@@ -1187,6 +1187,14 @@
       "sectionId": "groceries",
       "createdAt": "2026-12-28T02:06:25.752Z",
       "updatedAt": "2026-12-28T02:06:25.752Z"
+    },
+    {
+      "id": "749f7405-0256-48cf-83ee-ad8a9d5d1d7f",
+      "text": "Dave’s White Bread for sandwiches",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-28T02:06:49.043Z",
+      "updatedAt": "2026-12-28T02:06:49.043Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
