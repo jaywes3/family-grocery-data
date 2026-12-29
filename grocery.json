@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-29T20:45:10.848Z",
+  "updatedAt": "2026-12-29T20:45:16.801Z",
   "sections": [
     {
       "id": "groceries",
@@ -1741,6 +1741,14 @@
       "sectionId": "target",
       "createdAt": "2026-12-29T14:42:54.023Z",
       "updatedAt": "2026-12-29T14:42:54.023Z"
+    },
+    {
+      "id": "e87450e4-4fb5-405c-9ffe-072baae16c8a",
+      "text": "Parchment paper",
+      "done": false,
+      "sectionId": "target",
+      "createdAt": "2026-12-29T20:45:16.355Z",
+      "updatedAt": "2026-12-29T20:45:16.355Z"
     }
   ]
 }
