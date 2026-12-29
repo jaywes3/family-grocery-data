@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-29T23:01:27.103Z",
+  "updatedAt": "2026-12-29T23:36:47.870Z",
   "sections": [
     {
       "id": "groceries",
@@ -1679,10 +1679,11 @@
     {
       "id": "265207f0-f038-450b-9698-9837a80a90c4",
       "text": "20oz smart water (it’s free)",
-      "done": false,
+      "done": true,
       "sectionId": "target",
       "createdAt": "2026-12-22T23:00:36.241Z",
-      "updatedAt": "2026-12-22T23:00:36.241Z"
+      "updatedAt": "2026-12-29T23:36:47.584Z",
+      "deletedAt": "2026-12-29T23:36:47.584Z"
     },
     {
       "id": "878a27b1-8aeb-40f9-b5fd-6506252d1fee",
