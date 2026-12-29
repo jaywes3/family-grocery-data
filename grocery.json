@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-29T23:36:47.870Z",
+  "updatedAt": "2026-12-29T23:36:58.275Z",
   "sections": [
     {
       "id": "groceries",
@@ -1280,6 +1280,14 @@
       "createdAt": "2026-12-28T16:31:23.279Z",
       "updatedAt": "2026-12-28T21:08:45.313Z",
       "deletedAt": "2026-12-28T21:08:45.313Z"
+    },
+    {
+      "id": "b2945c79-1557-4268-877e-79222531abac",
+      "text": "Baja sauce",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2026-12-29T23:36:57.963Z",
+      "updatedAt": "2026-12-29T23:36:57.963Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
