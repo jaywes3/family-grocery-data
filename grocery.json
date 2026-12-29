@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-29T20:44:57.622Z",
+  "updatedAt": "2026-12-29T20:44:59.101Z",
   "sections": [
     {
       "id": "groceries",
@@ -1381,10 +1381,11 @@
     {
       "id": "a86cc02f-6818-45a2-bda0-acbea4785963",
       "text": "Dry lubricant",
-      "done": false,
+      "done": true,
       "sectionId": "section-lowe-s-d61e74c6",
       "createdAt": "2026-12-29T17:54:27.014Z",
-      "updatedAt": "2026-12-29T17:54:27.014Z"
+      "updatedAt": "2026-12-29T20:44:58.421Z",
+      "deletedAt": "2026-12-29T20:44:58.421Z"
     },
     {
       "id": "ef06e517-405d-4273-951d-1b04413c4b2c",
