@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-29T12:27:01.987Z",
+  "updatedAt": "2026-12-29T13:02:05.186Z",
   "sections": [
     {
       "id": "groceries",
@@ -1688,6 +1688,14 @@
       "sectionId": "target",
       "createdAt": "2026-12-29T12:27:01.705Z",
       "updatedAt": "2026-12-29T12:27:01.705Z"
+    },
+    {
+      "id": "00a0222e-e1ee-4b30-9882-81ed6bdbe6ad",
+      "text": "Fridge Water filter",
+      "done": false,
+      "sectionId": "target",
+      "createdAt": "2026-12-29T13:02:04.827Z",
+      "updatedAt": "2026-12-29T13:02:04.827Z"
     }
   ]
 }
