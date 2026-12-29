@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-29T13:02:05.186Z",
+  "updatedAt": "2026-12-29T13:59:08.856Z",
   "sections": [
     {
       "id": "groceries",
@@ -1696,6 +1696,14 @@
       "sectionId": "target",
       "createdAt": "2026-12-29T13:02:04.827Z",
       "updatedAt": "2026-12-29T13:02:04.827Z"
+    },
+    {
+      "id": "3e4f25ee-c4a2-4161-ad36-61700616012d",
+      "text": "60W bulbs (4 of them)",
+      "done": false,
+      "sectionId": "target",
+      "createdAt": "2026-12-29T13:59:08.335Z",
+      "updatedAt": "2026-12-29T13:59:08.335Z"
     }
   ]
 }
