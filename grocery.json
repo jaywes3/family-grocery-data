@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-29T17:54:27.650Z",
+  "updatedAt": "2026-12-29T17:54:54.835Z",
   "sections": [
     {
       "id": "groceries",
@@ -1384,6 +1384,14 @@
       "sectionId": "section-lowe-s-d61e74c6",
       "createdAt": "2026-12-29T17:54:27.014Z",
       "updatedAt": "2026-12-29T17:54:27.014Z"
+    },
+    {
+      "id": "ef06e517-405d-4273-951d-1b04413c4b2c",
+      "text": "Toilet paper bar 8 inch?",
+      "done": false,
+      "sectionId": "section-lowe-s-d61e74c6",
+      "createdAt": "2026-12-29T17:54:54.452Z",
+      "updatedAt": "2026-12-29T17:54:54.452Z"
     },
     {
       "id": "cec1d597-eb13-4c14-9235-67dcc5f4b1c5",
