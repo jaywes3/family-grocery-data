@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2026-12-29T22:58:56.439Z",
+  "updatedAt": "2026-12-29T22:58:57.996Z",
   "sections": [
     {
       "id": "groceries",
@@ -1739,10 +1739,11 @@
     {
       "id": "113e686b-0d7e-4985-b98b-1f4f4dd09127",
       "text": "Kinder’s fries",
-      "done": false,
+      "done": true,
       "sectionId": "target",
       "createdAt": "2026-12-29T14:42:54.023Z",
-      "updatedAt": "2026-12-29T14:42:54.023Z"
+      "updatedAt": "2026-12-29T22:58:57.689Z",
+      "deletedAt": "2026-12-29T22:58:57.689Z"
     },
     {
       "id": "e87450e4-4fb5-405c-9ffe-072baae16c8a",
