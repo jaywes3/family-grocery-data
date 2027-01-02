@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2027-01-02T17:38:28.540Z",
+  "updatedAt": "2027-01-02T17:39:12.496Z",
   "sections": [
     {
       "id": "groceries",
@@ -1327,6 +1327,14 @@
       "sectionId": "groceries",
       "createdAt": "2027-01-02T17:38:28.129Z",
       "updatedAt": "2027-01-02T17:38:28.129Z"
+    },
+    {
+      "id": "d8dbc5b2-a513-456f-bc26-9bcef771a09a",
+      "text": "Clorox wipes",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2027-01-02T17:39:11.994Z",
+      "updatedAt": "2027-01-02T17:39:11.994Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
