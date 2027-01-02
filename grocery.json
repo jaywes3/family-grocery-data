@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2027-01-02T17:37:09.047Z",
+  "updatedAt": "2027-01-02T17:37:26.194Z",
   "sections": [
     {
       "id": "groceries",
@@ -1304,6 +1304,14 @@
       "sectionId": "groceries",
       "createdAt": "2027-01-02T17:37:08.657Z",
       "updatedAt": "2027-01-02T17:37:08.657Z"
+    },
+    {
+      "id": "fa76e8bd-6080-42a4-96f1-1af051d56e6e",
+      "text": "Regular coke caffeine free",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2027-01-02T17:37:25.809Z",
+      "updatedAt": "2027-01-02T17:37:25.809Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
