@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2027-01-02T17:38:00.014Z",
+  "updatedAt": "2027-01-02T17:38:28.540Z",
   "sections": [
     {
       "id": "groceries",
@@ -1319,6 +1319,14 @@
       "sectionId": "groceries",
       "createdAt": "2027-01-02T17:37:59.615Z",
       "updatedAt": "2027-01-02T17:37:59.615Z"
+    },
+    {
+      "id": "b1a473a2-8d19-4883-a99a-c6256dde8faa",
+      "text": "Dijon mustard",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2027-01-02T17:38:28.129Z",
+      "updatedAt": "2027-01-02T17:38:28.129Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
