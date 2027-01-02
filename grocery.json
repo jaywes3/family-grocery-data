@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2027-01-02T17:37:26.194Z",
+  "updatedAt": "2027-01-02T17:37:54.373Z",
   "sections": [
     {
       "id": "groceries",
@@ -760,15 +760,6 @@
       "deletedAt": "2026-12-12T22:45:28.246Z"
     },
     {
-      "id": "03a6caa0-08e3-4169-8198-18e7d1243104",
-      "text": "Honey mustard",
-      "done": true,
-      "sectionId": "groceries",
-      "createdAt": "2026-12-14T17:08:53.750Z",
-      "updatedAt": "2026-12-15T03:21:45.363Z",
-      "deletedAt": "2026-12-15T03:21:45.362Z"
-    },
-    {
       "id": "9d921ecf-72c6-4dca-b8ac-333795c94862",
       "text": "Snap & go kleenex",
       "done": true,
@@ -1312,6 +1303,14 @@
       "sectionId": "groceries",
       "createdAt": "2027-01-02T17:37:25.809Z",
       "updatedAt": "2027-01-02T17:37:25.809Z"
+    },
+    {
+      "id": "fc636458-0739-44ec-9f78-1f90c005789b",
+      "text": "Honey mustard",
+      "done": false,
+      "sectionId": "groceries",
+      "createdAt": "2027-01-02T17:37:53.909Z",
+      "updatedAt": "2027-01-02T17:37:53.909Z"
     },
     {
       "id": "5f22374d-a821-4e6c-9cfa-e57060a74d15",
