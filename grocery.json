@@ -1,7 +1,7 @@
 {
   "app": "Hearthside Shared Grocery List",
   "formatVersion": 3,
-  "updatedAt": "2027-01-02T18:32:30.250Z",
+  "updatedAt": "2027-01-02T18:32:34.978Z",
   "sections": [
     {
       "id": "groceries",
@@ -1262,10 +1262,10 @@
     {
       "id": "1f770f08-cf52-4e49-aa0c-2d13e8b78f4f",
       "text": "Rum",
-      "done": false,
+      "done": true,
       "sectionId": "groceries",
       "createdAt": "2027-01-02T17:37:03.930Z",
-      "updatedAt": "2027-01-02T17:37:03.930Z"
+      "updatedAt": "2027-01-02T18:32:34.566Z"
     },
     {
       "id": "4936e28f-78e7-4026-8585-e02b9942b3c7",
